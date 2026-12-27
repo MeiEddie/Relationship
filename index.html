@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>几个人 · 人物关系连接图</title>
+<meta http-equiv="refresh" content="0; url=./web/">
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; margin: 40vh auto 0; text-align: center; color: #333; }
+  @media (prefers-color-scheme: dark) { body { background: #111; color: #eee; } a { color: #8ab4f8; } }
+</style>
+</head>
+<body>
+<p>正在打开「几个人」… 若没有自动跳转，请点 <a href="./web/">这里</a>。</p>
+<script>
+  // GitHub Pages 根目录入口：跳转到 web/ 下的应用，保留分享链接的查询参数和 #from=&to= 哈希
+  (function () {
+    var path = location.pathname;
+    if (path.slice(-1) !== '/') path += '/';
+    location.replace(path + 'web/' + location.search + location.hash);
+  })();
+</script>
+</body>
+</html>
