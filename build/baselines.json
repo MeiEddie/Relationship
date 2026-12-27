@@ -1,0 +1,1192 @@
+[
+  {
+    "a": "ma-yun",
+    "b": "einstein",
+    "min": 4,
+    "max": 4,
+    "note": "v0.47.0 补边后由 5–7 步缩短为 4 步"
+  },
+  {
+    "a": "ma-yun",
+    "b": "zhang-baizhi",
+    "min": 3,
+    "max": 5,
+    "note": ""
+  },
+  {
+    "a": "yao-ming",
+    "b": "larry-page",
+    "min": 5,
+    "max": 5,
+    "note": "v0.47.0 补边后由 6–8 步缩短为 5 步"
+  },
+  {
+    "a": "shen-nanpeng",
+    "b": "ma-huateng",
+    "min": 2,
+    "max": 2,
+    "note": "沈南鹏—王兴—马化腾"
+  },
+  {
+    "a": "qian-xuesen",
+    "b": "feng-kamen",
+    "min": 1,
+    "max": 1,
+    "note": ""
+  },
+  {
+    "a": "chris-paul",
+    "b": "james-franck",
+    "min": 11,
+    "max": 11,
+    "note": "v0.47.0 补边后由 15–19 步缩短为 11 步"
+  },
+  {
+    "a": "feng-kamen",
+    "b": "qian-xuesen",
+    "min": 1,
+    "max": 1,
+    "note": "师从已双向：冯·卡门—钱学森直接 1 步"
+  },
+  {
+    "a": "ma-yun",
+    "b": "qian-xuesen",
+    "min": 6,
+    "max": 6,
+    "note": "v0.10.0 起经核物理—九院线并入主分量；v0.47.0 补边后由 8–8 步缩短为 6 步"
+  },
+  {
+    "a": "wu-jianxiong",
+    "b": "hu-shi",
+    "min": 1,
+    "max": 1,
+    "note": ""
+  },
+  {
+    "a": "qian-sanqiang",
+    "b": "irene-joliot-curie",
+    "min": 1,
+    "max": 1,
+    "note": ""
+  },
+  {
+    "a": "xunzi",
+    "b": "han-feizi",
+    "min": 1,
+    "max": 1,
+    "note": ""
+  },
+  {
+    "a": "zhang-yiming",
+    "b": "ma-huateng",
+    "min": 3,
+    "max": 3,
+    "note": "张一鸣—沈南鹏—王兴—马化腾（投资逆向可走）"
+  },
+  {
+    "a": "mo-yan",
+    "b": "yu-hua",
+    "min": 1,
+    "max": 1,
+    "note": ""
+  },
+  {
+    "a": "liu-xiang",
+    "b": "warren-buffett",
+    "min": 4,
+    "max": 4,
+    "note": "v0.13.0 起经姚明接入主分量，原为跨圈 -1；v0.47.0 补边后由 6–6 步缩短为 4 步"
+  },
+  {
+    "a": "akira-kurosawa",
+    "b": "zhang-yimou",
+    "min": 3,
+    "max": 3,
+    "note": "黑泽明—卢卡斯—斯皮尔伯格—张艺谋"
+  },
+  {
+    "a": "huang-renxun",
+    "b": "ma-yun",
+    "min": 2,
+    "max": 2,
+    "note": "黄仁勋—雷军—马云"
+  },
+  {
+    "a": "yao-ming",
+    "b": "kylian-mbappe",
+    "min": 3,
+    "max": 3,
+    "note": "姚明—詹姆斯—姆巴佩"
+  },
+  {
+    "a": "tian-zhuangzhuang",
+    "b": "zhang-yimou",
+    "min": 1,
+    "max": 1,
+    "note": "北电78级同窗：田壮壮—张艺谋"
+  },
+  {
+    "a": "hayao-miyazaki",
+    "b": "steve-jobs",
+    "min": 2,
+    "max": 2,
+    "note": "宫崎骏—拉塞特—乔布斯"
+  },
+  {
+    "a": "andrew-carnegie",
+    "b": "j-p-morgan",
+    "min": 2,
+    "max": 2,
+    "note": "卡内基—施瓦布—摩根"
+  },
+  {
+    "a": "taylor-swift",
+    "b": "beyonce",
+    "min": 2,
+    "max": 2,
+    "note": "泰勒·斯威夫特—希兰—碧昂丝"
+  },
+  {
+    "a": "tom-cruise",
+    "b": "steven-spielberg",
+    "min": 1,
+    "max": 1,
+    "note": "少数派报告 / 世界大战"
+  },
+  {
+    "a": "erling-haaland",
+    "b": "ma-yun",
+    "min": 5,
+    "max": 5,
+    "note": "v0.15.0 哈兰德→瓜迪奥拉→梅西→…→马云；v0.47.0 补边后由 9–9 步缩短为 5 步"
+  },
+  {
+    "a": "harry-kane",
+    "b": "ma-yun",
+    "min": 5,
+    "max": 5,
+    "note": "凯恩→穆里尼奥→瓜迪奥拉→梅西→…→马云；v0.47.0 补边后由 10–10 步缩短为 5 步"
+  },
+  {
+    "a": "ding-junhui",
+    "b": "ma-yun",
+    "min": 2,
+    "max": 2,
+    "note": "丁俊晖→姚明→成龙→李连杰→马云；v0.47.0 补边后由 4–4 步缩短为 2 步"
+  },
+  {
+    "a": "su-yiming",
+    "b": "ma-yun",
+    "min": 5,
+    "max": 5,
+    "note": "苏翊鸣→徐克→周星驰→成龙→李连杰→马云"
+  },
+  {
+    "a": "zhang-chaoyang",
+    "b": "ma-yun",
+    "min": 2,
+    "max": 2,
+    "note": "张朝阳→丁磊→马云（首届西湖论剑）"
+  },
+  {
+    "a": "maradona",
+    "b": "ma-yun",
+    "min": 4,
+    "max": 4,
+    "note": "马拉多纳→梅西→内马尔→詹姆斯→…→马云；v0.47.0 补边后由 8–8 步缩短为 4 步"
+  },
+  {
+    "a": "yao-ming",
+    "b": "erling-haaland",
+    "min": 4,
+    "max": 4,
+    "note": "姚明—科比—詹姆斯—姆巴佩—梅西—瓜迪奥拉—哈兰德（末段师从逆向）；v0.47.0 补边后由 6–6 步缩短为 4 步"
+  },
+  {
+    "a": "robert-downey-jr",
+    "b": "ma-yun",
+    "min": 5,
+    "max": 5,
+    "note": "v0.16.0 唐尼→王学圻→范冰冰→成龙→李连杰→马云"
+  },
+  {
+    "a": "pablo-picasso",
+    "b": "ma-yun",
+    "min": 8,
+    "max": 8,
+    "note": "毕加索→张大千→徐悲鸿→泰戈尔→徐志摩→梁启超→张之洞—马化腾—马云（v0.21.0 新增梁启超—张之洞）"
+  },
+  {
+    "a": "qian-zhongshu",
+    "b": "ma-yun",
+    "min": 6,
+    "max": 6,
+    "note": "钱钟书→吴宓→胡适→梁启超→张之洞—马化腾—马云（v0.21.0）"
+  },
+  {
+    "a": "sun-yang",
+    "b": "ma-yun",
+    "min": 4,
+    "max": 4,
+    "note": "孙杨→菲尔普斯→科比→姚明→成龙→李连杰→马云；v0.47.0 补边后由 6–6 步缩短为 4 步"
+  },
+  {
+    "a": "usain-bolt",
+    "b": "ma-yun",
+    "min": 4,
+    "max": 4,
+    "note": "博尔特→苏炳添→刘翔→姚明→成龙→李连杰→马云；v0.47.0 补边后由 6–6 步缩短为 4 步"
+  },
+  {
+    "a": "karl-lagerfeld",
+    "b": "ma-yun",
+    "min": 4,
+    "max": 4,
+    "note": "拉格斐→周迅→章子怡→李连杰→马云"
+  },
+  {
+    "a": "amir-khan",
+    "b": "ma-yun",
+    "min": 3,
+    "max": 3,
+    "note": "阿米尔·汗→成龙→李连杰→马云"
+  },
+  {
+    "a": "tu-youyou",
+    "b": "ma-yun",
+    "min": 4,
+    "max": 4,
+    "note": "屠呦呦→施一公→姚期智→张亚勤→李彦宏→马云；v0.47.0 补边后由 5–5 步缩短为 4 步"
+  },
+  {
+    "a": "jia-zhangke",
+    "b": "ma-yun",
+    "min": 4,
+    "max": 4,
+    "note": "贾樟柯→谢飞→陈凯歌→王中军→马云"
+  },
+  {
+    "a": "tu-youyou",
+    "b": "erling-haaland",
+    "min": 9,
+    "max": 9,
+    "note": "屠呦呦→施一公→姚期智→…→马云→李连杰→成龙→姚明→科比→詹姆斯→姆巴佩→梅西→瓜迪奥拉—哈兰德；v0.47.0 补边后由 14–14 步缩短为 9 步"
+  },
+  {
+    "a": "kafka",
+    "b": "ma-yun",
+    "min": 5,
+    "max": 5,
+    "note": "v0.17.0 卡夫卡—爱因斯坦→…→马云；v0.47.0 补边后由 7–7 步缩短为 5 步"
+  },
+  {
+    "a": "daniel-tsui",
+    "b": "ma-yun",
+    "min": 3,
+    "max": 3,
+    "note": "崔琦—杨振宁；v0.47.0 补边后由 5–5 步缩短为 3 步"
+  },
+  {
+    "a": "charles-kao",
+    "b": "ma-yun",
+    "min": 3,
+    "max": 3,
+    "note": "高锟—杨振宁；v0.47.0 补边后由 5–5 步缩短为 3 步"
+  },
+  {
+    "a": "james-watson",
+    "b": "ma-yun",
+    "min": 3,
+    "max": 3,
+    "note": "沃森—杨振宁，克里克随沃森并入；v0.47.0 补边后由 5–5 步缩短为 3 步"
+  },
+  {
+    "a": "cao-guowei",
+    "b": "ma-yun",
+    "min": 1,
+    "max": 1,
+    "note": "曹国伟—马云"
+  },
+  {
+    "a": "chen-tianqiao",
+    "b": "ma-yun",
+    "min": 2,
+    "max": 2,
+    "note": "陈天桥—丁磊—马云"
+  },
+  {
+    "a": "yang-mi",
+    "b": "ma-yun",
+    "min": 3,
+    "max": 3,
+    "note": "杨幂—陈可辛（章子怡同片）"
+  },
+  {
+    "a": "steve-case",
+    "b": "ma-yun",
+    "min": 2,
+    "max": 2,
+    "note": "凯斯—盖茨—马云"
+  },
+  {
+    "a": "celine-dion",
+    "b": "ma-yun",
+    "min": 4,
+    "max": 4,
+    "note": "席琳·迪翁—碧昂丝—…"
+  },
+  {
+    "a": "yang-yang",
+    "b": "ma-yun",
+    "min": 2,
+    "max": 2,
+    "note": "杨扬—姚明—成龙—李连杰—马云；v0.47.0 补边后由 4–4 步缩短为 2 步"
+  },
+  {
+    "a": "li-shufu",
+    "b": "ma-yun",
+    "min": 4,
+    "max": 4,
+    "note": "李书福—王传福—巴菲特—盖茨—马云（投资逆向可走）"
+  },
+  {
+    "a": "ma-yun",
+    "b": "nicolaus-copernicus",
+    "min": 21,
+    "max": 21,
+    "note": "哥白尼—雷提库斯—梅兰希通—路德—查理五世—亨利八世—伊丽莎白一世—培根—霍布斯—沃利斯—牛顿—伏尔泰→…→马云（牛顿—伏尔泰学脉捷径）；v0.47.0 补边后由 27–27 步缩短为 21 步"
+  },
+  {
+    "a": "ma-yun",
+    "b": "max-planck",
+    "min": 5,
+    "max": 5,
+    "note": "v0.47.0 补边后由 7–7 步缩短为 5 步"
+  },
+  {
+    "a": "ma-yun",
+    "b": "kelvin",
+    "min": 7,
+    "max": 7,
+    "note": "开尔文—亥姆霍兹—普朗克；v0.47.0 补边后由 9–9 步缩短为 7 步"
+  },
+  {
+    "a": "ma-yun",
+    "b": "lorentz",
+    "min": 5,
+    "max": 5,
+    "note": "洛伦兹—普朗克；v0.47.0 补边后由 7–7 步缩短为 5 步"
+  },
+  {
+    "a": "ma-yun",
+    "b": "michael-faraday",
+    "min": 9,
+    "max": 9,
+    "note": "法拉第—麦克斯韦—开尔文；v0.47.0 补边后由 11–11 步缩短为 9 步"
+  },
+  {
+    "a": "ma-yun",
+    "b": "gorky",
+    "min": 9,
+    "max": 9,
+    "note": "马云—马化腾—张之洞—梁启超—徐志摩—泰戈尔—甘地—托尔斯泰—契诃夫—高尔基（v0.21.0）"
+  },
+  {
+    "a": "ma-yun",
+    "b": "pierre-curie",
+    "min": 6,
+    "max": 6,
+    "note": "居里—贝可勒尔—玛丽·居里；v0.47.0 补边后由 8–8 步缩短为 6 步"
+  },
+  {
+    "a": "ma-yun",
+    "b": "mark-twain",
+    "min": 10,
+    "max": 10,
+    "note": "马克·吐温—特斯拉—爱迪生—摩根；v0.47.0 补边后由 12–12 步缩短为 10 步"
+  },
+  {
+    "a": "ma-yun",
+    "b": "leibniz",
+    "min": 12,
+    "max": 12,
+    "note": "马云→…→伏尔泰—牛顿—莱布尼茨（牛顿—伏尔泰学脉捷径）；v0.47.0 补边后由 18–18 步缩短为 12 步"
+  },
+  {
+    "a": "ma-yun",
+    "b": "titian",
+    "min": 20,
+    "max": 20,
+    "note": "提香—米开朗基罗—达·芬奇—弗朗索瓦一世—亨利八世—伊丽莎白一世—培根—霍布斯—沃利斯—牛顿—伏尔泰→…→马云；v0.47.0 补边后由 26–26 步缩短为 20 步"
+  },
+  {
+    "a": "ma-yun",
+    "b": "tan-sitong",
+    "min": 4,
+    "max": 4,
+    "note": "马云—马化腾—张之洞—梁启超—谭嗣同（v0.21.0）"
+  },
+  {
+    "a": "ma-yun",
+    "b": "lin-yutang",
+    "min": 5,
+    "max": 5,
+    "note": "马云—马化腾—张之洞—梁启超—胡适—林语堂（v0.21.0）"
+  },
+  {
+    "a": "ma-yun",
+    "b": "mao-dun",
+    "min": 6,
+    "max": 6,
+    "note": "马云—马化腾—张之洞—梁启超—胡适—鲁迅—茅盾（v0.21.0）"
+  },
+  {
+    "a": "ma-yun",
+    "b": "zhu-ziqing",
+    "min": 7,
+    "max": 7,
+    "note": "马云—马化腾—张之洞—梁启超—胡适—鲁迅—茅盾—叶圣陶—朱自清（v0.21.0）；v0.47.0 补边后由 8–8 步缩短为 7 步"
+  },
+  {
+    "a": "ma-yun",
+    "b": "qi-rushan",
+    "min": 8,
+    "max": 8,
+    "note": "马云—马化腾—张之洞—梁启超—胡适—蔡元培—萧伯纳—梅兰芳—齐如山（v0.21.0）"
+  },
+  {
+    "a": "fu-sinian",
+    "b": "ma-yun",
+    "min": 5,
+    "max": 5,
+    "note": "傅斯年→胡适→梁启超→张之洞—马化腾—马云（v0.21.0）"
+  },
+  {
+    "a": "ma-yun",
+    "b": "fu-sinian",
+    "min": 5,
+    "max": 5,
+    "note": "师从双向：马云—马化腾—张之洞—梁启超—胡适→傅斯年（v0.21.0）"
+  },
+  {
+    "a": "matteo-ricci",
+    "b": "ma-yun",
+    "min": 14,
+    "max": 14,
+    "note": "利玛窦→克拉维乌斯→伽利略→牛顿→伏尔泰→…→马云（伽利略—牛顿、牛顿—伏尔泰学脉捷径）；v0.47.0 补边后由 20–20 步缩短为 14 步"
+  },
+  {
+    "a": "ma-yun",
+    "b": "matteo-ricci",
+    "min": 14,
+    "max": 14,
+    "note": "师从双向：…—伏尔泰—牛顿—伽利略—克拉维乌斯—利玛窦；v0.47.0 补边后由 20–20 步缩短为 14 步"
+  },
+  {
+    "a": "ma-yun",
+    "b": "piaget",
+    "min": 5,
+    "max": 5,
+    "note": "皮亚杰—爱因斯坦；v0.47.0 补边后由 7–7 步缩短为 5 步"
+  },
+  {
+    "a": "ma-yun",
+    "b": "werner-von-siemens",
+    "min": 8,
+    "max": 8,
+    "note": "西门子—开尔文；v0.47.0 补边后由 10–10 步缩短为 8 步"
+  },
+  {
+    "a": "cao-cao",
+    "b": "wang-xizhi",
+    "min": 2,
+    "max": 2,
+    "note": "曹操—钟繇—王羲之（王羲之正书得力于钟繇，学脉师承捷径）"
+  },
+  {
+    "a": "sun-zhongshan",
+    "b": "ma-yun",
+    "min": 5,
+    "max": 5,
+    "note": "孙中山—杨度—袁世凯—张之洞—马化腾—马云"
+  },
+  {
+    "a": "zeng-guofan",
+    "b": "ma-yun",
+    "min": 6,
+    "max": 6,
+    "note": "曾国藩—郭嵩焘—严复—梁启超—张之洞—马化腾—马云"
+  },
+  {
+    "a": "wang-wei",
+    "b": "li-bai",
+    "min": 2,
+    "max": 2,
+    "note": "王维—孟浩然—李白"
+  },
+  {
+    "a": "zinedine-zidane",
+    "b": "david-beckham",
+    "min": 1,
+    "max": 1,
+    "note": "v0.22.0 皇马队友"
+  },
+  {
+    "a": "zhang-jike",
+    "b": "ma-long",
+    "min": 1,
+    "max": 1,
+    "note": "国乒男单对手"
+  },
+  {
+    "a": "tang-xuanzong",
+    "b": "li-bai",
+    "min": 1,
+    "max": 1,
+    "note": "李白待诏翰林"
+  },
+  {
+    "a": "xu-haifeng",
+    "b": "lang-ping",
+    "min": 1,
+    "max": 1,
+    "note": "1984 年奥运代表团"
+  },
+  {
+    "a": "lee-chong-wei",
+    "b": "ma-yun",
+    "min": 3,
+    "max": 3,
+    "note": "李宗伟—林丹—姚明—成龙—李连杰—马云；v0.47.0 补边后由 5–5 步缩短为 3 步"
+  },
+  {
+    "a": "donald-trump",
+    "b": "keir-starmer",
+    "min": 1,
+    "max": 1,
+    "note": "2025 年 2 月斯塔默访白宫"
+  },
+  {
+    "a": "donald-trump",
+    "b": "friedrich-merz",
+    "min": 1,
+    "max": 1,
+    "note": "2025 年 6 月梅尔茨访白宫"
+  },
+  {
+    "a": "donald-trump",
+    "b": "giorgia-meloni",
+    "min": 1,
+    "max": 1,
+    "note": "海湖庄园会面"
+  },
+  {
+    "a": "vladimir-putin",
+    "b": "mikhail-gorbachev",
+    "min": 2,
+    "max": 2,
+    "note": "普京—叶利钦—戈尔巴乔夫"
+  },
+  {
+    "a": "narendra-modi",
+    "b": "prabowo-subianto",
+    "min": 1,
+    "max": 1,
+    "note": "2025 年 1 月共和国日主宾"
+  },
+  {
+    "a": "angela-merkel",
+    "b": "helmut-kohl",
+    "min": 1,
+    "max": 1,
+    "note": "科尔提携默克尔"
+  },
+  {
+    "a": "john-adams",
+    "b": "abigail-adams",
+    "min": 1,
+    "max": 1,
+    "note": "亚当斯夫妇"
+  },
+  {
+    "a": "john-quincy-adams",
+    "b": "andrew-jackson",
+    "min": 1,
+    "max": 1,
+    "note": "1824/1828 年大选对手"
+  },
+  {
+    "a": "porfirio-diaz",
+    "b": "william-howard-taft",
+    "min": 1,
+    "max": 1,
+    "note": "1909 年埃尔帕索会晤"
+  },
+  {
+    "a": "kim-dae-jung",
+    "b": "kim-jong-il",
+    "min": 1,
+    "max": 1,
+    "note": "2000 年平壤首脑会谈"
+  },
+  {
+    "a": "woodrow-wilson",
+    "b": "georges-clemenceau",
+    "min": 1,
+    "max": 1,
+    "note": "1919 年巴黎和会"
+  },
+  {
+    "a": "ma-yun",
+    "b": "kim-dae-jung",
+    "min": 5,
+    "max": 5,
+    "note": "马云—盖茨—奥巴马—梅德韦杰夫—金正日—金大中"
+  },
+  {
+    "a": "sun-zhongshan",
+    "b": "zou-lu",
+    "min": 1,
+    "max": 1,
+    "note": "孙中山委任邹鲁为国立广东大学首任校长"
+  },
+  {
+    "a": "wang-li",
+    "b": "liang-qichao",
+    "min": 1,
+    "max": 1,
+    "note": "清华国学研究院师从"
+  },
+  {
+    "a": "chen-yinke",
+    "b": "liu-jie",
+    "min": 1,
+    "max": 1,
+    "note": "清华师从，后同在中大历史系"
+  },
+  {
+    "a": "qiu-chengtong",
+    "b": "zhu-xiping",
+    "min": 1,
+    "max": 1,
+    "note": "庞加莱猜想研究"
+  },
+  {
+    "a": "cao-huaidong",
+    "b": "qiu-chengtong",
+    "min": 1,
+    "max": 1,
+    "note": "普林斯顿博士，师从丘成桐"
+  },
+  {
+    "a": "gao-song",
+    "b": "tang-hongwu",
+    "min": 1,
+    "max": 1,
+    "note": "2026 年 7 月校长交接"
+  },
+  {
+    "a": "hu-shi",
+    "b": "chen-xujing",
+    "min": 1,
+    "max": 1,
+    "note": "1934 年全盘西化论战"
+  },
+  {
+    "a": "lu-xun",
+    "b": "feng-naichao",
+    "min": 1,
+    "max": 1,
+    "note": "1928 年革命文学论战"
+  },
+  {
+    "a": "ma-yun",
+    "b": "wang-li",
+    "min": 4,
+    "max": 4,
+    "note": "马云—马化腾—张之洞—梁启超—王力"
+  },
+  {
+    "a": "ma-yun",
+    "b": "chen-yinke",
+    "min": 5,
+    "max": 5,
+    "note": "马云—马化腾—张之洞—梁启超—胡适—陈寅恪"
+  },
+  {
+    "a": "ma-yun",
+    "b": "zhu-xiping",
+    "min": 4,
+    "max": 4,
+    "note": "马云—李彦宏—张亚勤—姚期智—丘成桐—朱熹平；v0.47.0 补边后由 5–5 步缩短为 4 步"
+  },
+  {
+    "a": "ma-yun",
+    "b": "chen-xujing",
+    "min": 5,
+    "max": 5,
+    "note": "马云—马化腾—张之洞—梁启超—胡适—陈序经"
+  },
+  {
+    "a": "ma-yun",
+    "b": "ke-lin",
+    "min": 6,
+    "max": 6,
+    "note": "马云—…—胡适—陈寅恪—许崇清—柯麟"
+  },
+  {
+    "a": "ma-yun",
+    "b": "zeng-xianzi",
+    "min": 6,
+    "max": 6,
+    "note": "校友企业家经蒲蛰龙、许宁生并入主分量；v0.47.0 补边后由 7–7 步缩短为 6 步"
+  },
+  {
+    "a": "zong-qinghou",
+    "b": "zhong-shanshan",
+    "min": 1,
+    "max": 1,
+    "note": "2000 年纯净水与天然水之争"
+  },
+  {
+    "a": "zong-qinghou",
+    "b": "dong-mingzhu",
+    "min": 1,
+    "max": 1,
+    "note": "2016 年央视《对话》同台"
+  },
+  {
+    "a": "toyoda-akio",
+    "b": "elon-musk",
+    "min": 1,
+    "max": 1,
+    "note": "2010 年丰田入股特斯拉"
+  },
+  {
+    "a": "bill-ackman",
+    "b": "carl-icahn",
+    "min": 1,
+    "max": 1,
+    "note": "2013 年康宝莱多空论战"
+  },
+  {
+    "a": "marc-andreessen",
+    "b": "peter-thiel",
+    "min": 1,
+    "max": 1,
+    "note": "Facebook 董事会同事"
+  },
+  {
+    "a": "yan-yan",
+    "b": "sun-zhengyi",
+    "min": 1,
+    "max": 1,
+    "note": "软银亚洲基金"
+  },
+  {
+    "a": "henry-paulson",
+    "b": "ben-bernanke",
+    "min": 1,
+    "max": 1,
+    "note": "2008 年金融危机救助"
+  },
+  {
+    "a": "warren-buffett",
+    "b": "philip-fisher",
+    "min": 1,
+    "max": 1,
+    "note": "登门拜访费雪请教"
+  },
+  {
+    "a": "abigail-johnson",
+    "b": "peter-lynch",
+    "min": 1,
+    "max": 1,
+    "note": "同属富达投资"
+  },
+  {
+    "a": "ma-yun",
+    "b": "zong-qinghou",
+    "min": 3,
+    "max": 3,
+    "note": "马云—雷军—董明珠—宗庆后"
+  },
+  {
+    "a": "ma-yun",
+    "b": "huang-hongsheng",
+    "min": 4,
+    "max": 4,
+    "note": "马云—雷军—董明珠—李东生—黄宏生"
+  },
+  {
+    "a": "ma-yun",
+    "b": "shao-yibo",
+    "min": 1,
+    "max": 1,
+    "note": "淘宝与易趣竞争"
+  },
+  {
+    "a": "ma-yun",
+    "b": "zhang-ying-jw",
+    "min": 2,
+    "max": 2,
+    "note": "马云—邵亦波—张颖"
+  },
+  {
+    "a": "ma-yun",
+    "b": "michael-milken",
+    "min": 5,
+    "max": 5,
+    "note": "马云—盖茨—奥巴马—特朗普—伊坎—米尔肯"
+  },
+  {
+    "a": "ma-yun",
+    "b": "andrew-mellon",
+    "min": 7,
+    "max": 7,
+    "note": "马云—盖茨—奥巴马—卡斯特罗—赫鲁晓夫—艾森豪威尔—杜鲁门—胡佛—梅隆；v0.47.0 补边后由 8–8 步缩短为 7 步"
+  },
+  {
+    "a": "ma-yun",
+    "b": "toyoda-akio",
+    "min": 5,
+    "max": 5,
+    "note": "马云—盖茨—纳德拉—奥特曼—马斯克—丰田章男"
+  },
+  {
+    "a": "ma-yun",
+    "b": "abigail-johnson",
+    "min": 4,
+    "max": 4,
+    "note": "马云—盖茨—巴菲特—博格—约翰逊"
+  },
+  {
+    "a": "tu-youyou",
+    "b": "lou-zhice",
+    "min": 1,
+    "max": 1,
+    "note": "北医生药学老师"
+  },
+  {
+    "a": "yuan-longping",
+    "b": "tu-youyou",
+    "min": 1,
+    "max": 1,
+    "note": "2019 年同获共和国勋章"
+  },
+  {
+    "a": "yuzuru-hanyu",
+    "b": "brian-orser",
+    "min": 1,
+    "max": 1,
+    "note": "2012 年起师从奥瑟"
+  },
+  {
+    "a": "yuzuru-hanyu",
+    "b": "evgeni-plushenko",
+    "min": 1,
+    "max": 1,
+    "note": "2014 年索契同场"
+  },
+  {
+    "a": "shen-kuo",
+    "b": "wang-an-shi",
+    "min": 1,
+    "max": 1,
+    "note": "熙宁变法分歧，斥为“壬人”"
+  },
+  {
+    "a": "shen-kuo",
+    "b": "su-shi",
+    "min": 1,
+    "max": 1,
+    "note": "乌台诗案公案（存疑）"
+  },
+  {
+    "a": "seiji-ozawa",
+    "b": "leonard-bernstein",
+    "min": 1,
+    "max": 1,
+    "note": "1961 年伯恩斯坦收为弟子"
+  },
+  {
+    "a": "seiji-ozawa",
+    "b": "herbert-von-karajan",
+    "min": 1,
+    "max": 1,
+    "note": "1960 年卡拉扬指挥比赛第一名"
+  },
+  {
+    "a": "seiji-ozawa",
+    "b": "li-delun",
+    "min": 1,
+    "max": 1,
+    "note": "1976 年访华结识"
+  },
+  {
+    "a": "herbert-von-karajan",
+    "b": "arturo-toscanini",
+    "min": 1,
+    "max": 1,
+    "note": "拜罗伊特相识并观摩排练"
+  },
+  {
+    "a": "gregg-popovich",
+    "b": "larry-brown",
+    "min": 1,
+    "max": 1,
+    "note": "1988 年邀其任马刺助教"
+  },
+  {
+    "a": "gregg-popovich",
+    "b": "phil-jackson",
+    "min": 1,
+    "max": 1,
+    "note": "NBA 季后赛多次交锋"
+  },
+  {
+    "a": "yang-qian",
+    "b": "du-li",
+    "min": 1,
+    "max": 1,
+    "note": "东京奥运射击队教练"
+  },
+  {
+    "a": "xu-haifeng",
+    "b": "du-li",
+    "min": 1,
+    "max": 1,
+    "note": "2004 年雅典射击队总教练"
+  },
+  {
+    "a": "xu-haifeng",
+    "b": "wang-yifu",
+    "min": 1,
+    "max": 1,
+    "note": "1984 年同队、后同任教"
+  },
+  {
+    "a": "guangxu",
+    "b": "zhen-fei",
+    "min": 1,
+    "max": 1,
+    "note": "光绪帝与珍妃"
+  },
+  {
+    "a": "cixi",
+    "b": "guangxu",
+    "min": 1,
+    "max": 1,
+    "note": "姨母兼养母"
+  },
+  {
+    "a": "cixi",
+    "b": "kang-youwei",
+    "min": 1,
+    "max": 1,
+    "note": "戊戌政变"
+  },
+  {
+    "a": "lee-kuan-yew",
+    "b": "lee-hsien-loong",
+    "min": 1,
+    "max": 1,
+    "note": "李光耀长子"
+  },
+  {
+    "a": "lee-kuan-yew",
+    "b": "goh-chok-tong",
+    "min": 1,
+    "max": 1,
+    "note": "1990—2004 年总理与资政"
+  },
+  {
+    "a": "volodymyr-zelensky",
+    "b": "vitali-klitschko",
+    "min": 1,
+    "max": 1,
+    "note": "2023 年公开交锋"
+  },
+  {
+    "a": "jose-mourinho",
+    "b": "andriy-shevchenko",
+    "min": 1,
+    "max": 1,
+    "note": "2006—2007 年切尔西"
+  },
+  {
+    "a": "luka-doncic",
+    "b": "goran-dragic",
+    "min": 1,
+    "max": 1,
+    "note": "2017 年欧锦赛队友"
+  },
+  {
+    "a": "luka-modric",
+    "b": "davor-suker",
+    "min": 1,
+    "max": 1,
+    "note": "足协主席与队长"
+  },
+  {
+    "a": "luka-modric",
+    "b": "zvonimir-boban",
+    "min": 2,
+    "max": 2,
+    "note": "莫德里奇—达沃·苏克—博班（v0.45.0 删除无同场依据的莫德里奇—博班直连边）"
+  },
+  {
+    "a": "kevin-de-bruyne",
+    "b": "eden-hazard",
+    "min": 1,
+    "max": 1,
+    "note": "比利时国家队队友"
+  },
+  {
+    "a": "usain-bolt",
+    "b": "yohan-blake",
+    "min": 1,
+    "max": 1,
+    "note": "牙买加短跑队队友"
+  },
+  {
+    "a": "karim-benzema",
+    "b": "james-rodriguez",
+    "min": 1,
+    "max": 1,
+    "note": "2014—2020 年皇马队友"
+  },
+  {
+    "a": "didier-drogba",
+    "b": "yaya-toure",
+    "min": 1,
+    "max": 1,
+    "note": "科特迪瓦国家队队友"
+  },
+  {
+    "a": "kenenisa-bekele",
+    "b": "haile-gebrselassie",
+    "min": 1,
+    "max": 1,
+    "note": "埃塞俄比亚两代长跑领军"
+  },
+  {
+    "a": "mohammed-bin-salman",
+    "b": "salman-bin-abdulaziz",
+    "min": 1,
+    "max": 1,
+    "note": "萨勒曼国王之子"
+  },
+  {
+    "a": "muammar-gaddafi",
+    "b": "saif-al-islam-gaddafi",
+    "min": 1,
+    "max": 1,
+    "note": "卡扎菲次子"
+  },
+  {
+    "a": "josip-broz-tito",
+    "b": "edvard-kardelj",
+    "min": 1,
+    "max": 1,
+    "note": "南共联盟长期战友"
+  },
+  {
+    "a": "josip-broz-tito",
+    "b": "milovan-djilas",
+    "min": 1,
+    "max": 1,
+    "note": "战后副总统、1954 年被开除"
+  },
+  {
+    "a": "kwame-nkrumah",
+    "b": "w-e-b-du-bois",
+    "min": 1,
+    "max": 1,
+    "note": "1961 年邀其主持非洲百科全书"
+  },
+  {
+    "a": "julius-nyerere",
+    "b": "ali-hassan-mwinyi",
+    "min": 1,
+    "max": 1,
+    "note": "1985 年接任总统"
+  },
+  {
+    "a": "gheorghe-hagi",
+    "b": "johan-cruyff",
+    "min": 1,
+    "max": 1,
+    "note": "1994—1996 年巴萨主帅"
+  },
+  {
+    "a": "ma-yun",
+    "b": "lou-zhice",
+    "min": 5,
+    "max": 5,
+    "note": "v0.47.0 补边后由 6–6 步缩短为 5 步"
+  },
+  {
+    "a": "ma-yun",
+    "b": "seiji-ozawa",
+    "min": 9,
+    "max": 9,
+    "note": "v0.47.0 补边后由 11–11 步缩短为 9 步"
+  },
+  {
+    "a": "ma-yun",
+    "b": "lee-hsien-loong",
+    "min": 7,
+    "max": 7,
+    "note": ""
+  },
+  {
+    "a": "ma-yun",
+    "b": "james-rodriguez",
+    "min": 4,
+    "max": 4,
+    "note": "v0.47.0 补边后由 9–9 步缩短为 4 步"
+  },
+  {
+    "a": "ma-yun",
+    "b": "w-e-b-du-bois",
+    "min": 7,
+    "max": 7,
+    "note": ""
+  },
+  {
+    "a": "ma-yun",
+    "b": "yuan-longping",
+    "min": 5,
+    "max": 5,
+    "note": "v0.47.0 补边后由 6–6 步缩短为 5 步"
+  },
+  {
+    "a": "ma-yun",
+    "b": "guangxu",
+    "min": 6,
+    "max": 6,
+    "note": ""
+  },
+  {
+    "a": "ma-yun",
+    "b": "vitali-klitschko",
+    "min": 5,
+    "max": 5,
+    "note": ""
+  },
+  {
+    "a": "ma-yun",
+    "b": "yaya-toure",
+    "min": 6,
+    "max": 6,
+    "note": "v0.47.0 补边后由 10–10 步缩短为 6 步"
+  },
+  {
+    "a": "ma-yun",
+    "b": "ali-hassan-mwinyi",
+    "min": 8,
+    "max": 8,
+    "note": ""
+  }
+]

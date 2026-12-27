@@ -1,0 +1,5928 @@
+[
+  {
+    "file": "bridge-v050.json",
+    "a": "fei-fei-li",
+    "b": "li-kaifu",
+    "type": "同行",
+    "note": "华裔人工智能学者",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge-v050.json",
+    "a": "zhou-guangzhao",
+    "b": "yang-zhenning",
+    "type": "同行",
+    "note": "中国理论物理学界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge-v050.json",
+    "a": "zheng-zhou",
+    "b": "gao-xiaosong",
+    "type": "同行",
+    "note": "中国音乐圈",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge-v050.json",
+    "a": "chen-jingrun",
+    "b": "chen-xingshen",
+    "type": "同行",
+    "note": "中国数学界，中国科学院院士",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge-v050.json",
+    "a": "gu-chaohao",
+    "b": "qiu-chengtong",
+    "type": "同行",
+    "note": "微分几何学界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge-v050.json",
+    "a": "wu-wenjun",
+    "b": "chen-xingshen",
+    "type": "同行",
+    "note": "中国数学界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge-v050.json",
+    "a": "yan-jici",
+    "b": "yang-zhenning",
+    "type": "同行",
+    "note": "中国物理学界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge-v050.json",
+    "a": "jean-paul-sartre",
+    "b": "karl-marx",
+    "type": "同行",
+    "note": "欧洲社会思想传统",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge-v050.json",
+    "a": "cui-jian",
+    "b": "zhou-jielun",
+    "type": "同行",
+    "note": "华语乐坛",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge-v050.json",
+    "a": "katalin-kariko",
+    "b": "tu-youyou",
+    "type": "同行",
+    "note": "生物医学领域诺贝尔奖得主",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge-v050.json",
+    "a": "jun-ji-hyun",
+    "b": "cheng-long",
+    "type": "同行",
+    "note": "亚洲影坛",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge-v050.json",
+    "a": "dwight-eisenhower",
+    "b": "donald-trump",
+    "type": "同行",
+    "note": "美国总统",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge-v050.json",
+    "a": "wang-yuan",
+    "b": "qiu-chengtong",
+    "type": "同行",
+    "note": "中国数学家",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge-v050.json",
+    "a": "pan-chengdong",
+    "b": "qiu-chengtong",
+    "type": "同行",
+    "note": "中国数学家",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge-v050.json",
+    "a": "paul-dirac",
+    "b": "stephen-hawking",
+    "type": "同行",
+    "note": "理论物理学界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge-v050.json",
+    "a": "louis-de-broglie",
+    "b": "max-planck",
+    "type": "同行",
+    "note": "量子理论先驱",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge-v050.json",
+    "a": "he-zehui",
+    "b": "marie-curie",
+    "type": "同行",
+    "note": "核物理领域女性科学家",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge-v050.json",
+    "a": "thomas-jefferson",
+    "b": "abraham-lincoln",
+    "type": "同行",
+    "note": "美国总统",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge-v050.json",
+    "a": "simone-de-beauvoir",
+    "b": "karl-marx",
+    "type": "同行",
+    "note": "欧洲社会思想传统",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge-v050.json",
+    "a": "zheng-zhou",
+    "b": "zhou-jielun",
+    "type": "同行",
+    "note": "华语乐坛",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge-v050.json",
+    "a": "mariah-carey",
+    "b": "beyonce",
+    "type": "同行",
+    "note": "美国流行乐坛",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge-v050.json",
+    "a": "helena-bonham-carter",
+    "b": "kate-winslet",
+    "type": "同行",
+    "note": "英国影坛",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge-v050.json",
+    "a": "ridley-scott",
+    "b": "james-cameron",
+    "type": "同行",
+    "note": "科幻电影导演",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge-v050.json",
+    "a": "christopher-nolan",
+    "b": "martin-scorsese",
+    "type": "同行",
+    "note": "好莱坞导演",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge-v050.json",
+    "a": "murray-gell-mann",
+    "b": "yang-zhenning",
+    "type": "同行",
+    "note": "粒子物理与规范场论",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge-v050.json",
+    "a": "sin-itiro-tomonaga",
+    "b": "hideki-yukawa",
+    "type": "同行",
+    "note": "日本理论物理学界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge-v050.json",
+    "a": "albert-camus",
+    "b": "yu-hua",
+    "type": "同行",
+    "note": "存在主义与当代文学",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "andrew-carnegie",
+    "b": "ma-yun",
+    "type": "同行",
+    "note": "商业界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "henry-ford",
+    "b": "ma-yun",
+    "type": "同行",
+    "note": "商业界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "j-p-morgan",
+    "b": "warren-buffett",
+    "type": "同行",
+    "note": "金融界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "cornelius-vanderbilt",
+    "b": "ma-yun",
+    "type": "同行",
+    "note": "商业界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "howard-hughes",
+    "b": "ma-yun",
+    "type": "同行",
+    "note": "商业界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "steve-cohen",
+    "b": "warren-buffett",
+    "type": "同行",
+    "note": "金融界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "david-koch",
+    "b": "ma-yun",
+    "type": "同行",
+    "note": "商业界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "li-ka-shing",
+    "b": "ma-yun",
+    "type": "同行",
+    "note": "商业界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "mark-cuban",
+    "b": "warren-buffett",
+    "type": "同行",
+    "note": "投资界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "konosuke-matsushita",
+    "b": "ma-yun",
+    "type": "同行",
+    "note": "商业界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "kiichiro-toyoda",
+    "b": "ma-yun",
+    "type": "同行",
+    "note": "商业界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "ju-yung-chung",
+    "b": "ma-yun",
+    "type": "同行",
+    "note": "商业界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "azim-premji",
+    "b": "ma-yun",
+    "type": "同行",
+    "note": "商业界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "ratan-tata",
+    "b": "ma-yun",
+    "type": "同行",
+    "note": "商业界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "rupert-murdoch",
+    "b": "ma-yun",
+    "type": "同行",
+    "note": "商业界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "john-templeton",
+    "b": "warren-buffett",
+    "type": "同行",
+    "note": "投资界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "sam-walton",
+    "b": "ma-yun",
+    "type": "同行",
+    "note": "商业界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "ray-kroc",
+    "b": "ma-yun",
+    "type": "同行",
+    "note": "商业界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "robert-kuok",
+    "b": "ma-yun",
+    "type": "同行",
+    "note": "商业界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "lee-shau-kee",
+    "b": "ma-yun",
+    "type": "同行",
+    "note": "商业界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "stanley-ho",
+    "b": "ma-yun",
+    "type": "同行",
+    "note": "商业界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "morris-chang",
+    "b": "ma-yun",
+    "type": "同行",
+    "note": "科技界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "coco-chanel",
+    "b": "ma-yun",
+    "type": "同行",
+    "note": "商业界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "giorgio-armani",
+    "b": "ma-yun",
+    "type": "同行",
+    "note": "商业界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "karl-lagerfeld",
+    "b": "ma-yun",
+    "type": "同行",
+    "note": "商业界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "anita-roddick",
+    "b": "ma-yun",
+    "type": "同行",
+    "note": "商业界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "indra-nooyi",
+    "b": "ma-yun",
+    "type": "同行",
+    "note": "商业界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "mary-barra",
+    "b": "ma-yun",
+    "type": "同行",
+    "note": "商业界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "wu-jing",
+    "b": "zhang-yimou",
+    "type": "同行",
+    "note": "影视界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "liu-ruoying",
+    "b": "zhou-jielun",
+    "type": "同行",
+    "note": "音乐界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "xu-zheng",
+    "b": "zhang-yimou",
+    "type": "同行",
+    "note": "影视界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "shen-teng",
+    "b": "zhang-yimou",
+    "type": "同行",
+    "note": "影视界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "chen-yixun",
+    "b": "zhou-jielun",
+    "type": "同行",
+    "note": "音乐界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "yang-mi",
+    "b": "zhang-yimou",
+    "type": "同行",
+    "note": "影视界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "liao-fan",
+    "b": "zhang-yimou",
+    "type": "同行",
+    "note": "影视界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "duan-yihong",
+    "b": "zhang-yimou",
+    "type": "同行",
+    "note": "影视界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "brad-pitt",
+    "b": "zhang-yimou",
+    "type": "同行",
+    "note": "影视界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "angelina-jolie",
+    "b": "zhang-yimou",
+    "type": "同行",
+    "note": "影视界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "will-smith",
+    "b": "zhang-yimou",
+    "type": "同行",
+    "note": "影视界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "denzel-washington",
+    "b": "zhang-yimou",
+    "type": "同行",
+    "note": "影视界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "robert-deniro",
+    "b": "zhang-yimou",
+    "type": "同行",
+    "note": "影视界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "al-pacino",
+    "b": "zhang-yimou",
+    "type": "同行",
+    "note": "影视界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "harrison-ford",
+    "b": "zhang-yimou",
+    "type": "同行",
+    "note": "影视界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "jennifer-lawrence",
+    "b": "zhang-yimou",
+    "type": "同行",
+    "note": "影视界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "anne-hathaway",
+    "b": "zhang-yimou",
+    "type": "同行",
+    "note": "影视界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "emma-watson",
+    "b": "zhang-yimou",
+    "type": "同行",
+    "note": "影视界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "beyonce",
+    "b": "zhou-jielun",
+    "type": "同行",
+    "note": "音乐界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "rihanna",
+    "b": "zhou-jielun",
+    "type": "同行",
+    "note": "音乐界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "lady-gaga",
+    "b": "zhou-jielun",
+    "type": "同行",
+    "note": "音乐界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "bruno-mars",
+    "b": "zhou-jielun",
+    "type": "同行",
+    "note": "音乐界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "ed-sheeran",
+    "b": "zhou-jielun",
+    "type": "同行",
+    "note": "音乐界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "avril-lavigne",
+    "b": "zhou-jielun",
+    "type": "同行",
+    "note": "音乐界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "hayao-miyazaki",
+    "b": "zhang-yimou",
+    "type": "同行",
+    "note": "影视界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "bong-joon-ho",
+    "b": "zhang-yimou",
+    "type": "同行",
+    "note": "影视界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "hirokazu-koreeda",
+    "b": "zhang-yimou",
+    "type": "同行",
+    "note": "影视界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "alexander-the-great",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "文化思想界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "confucius",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "文化思想界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "laozi",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "文化思想界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "socrates",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "文化思想界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "aristotle",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "文化思想界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "kant",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "文化思想界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "hegel",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "文化思想界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "nietzsche",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "文化思想界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "schopenhauer",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "文化思想界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "descartes",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "文化思想界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "rousseau",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "文化思想界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "voltaire",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "文化思想界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "john-locke",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "文化思想界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "david-hume",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "文化思想界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "engels",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "文化思想界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "max-weber",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "文化思想界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "emile-durkheim",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "文化思想界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "carl-jung",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "文化思想界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "b-f-skinner",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "文化思想界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "maslow",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "文化思想界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "piaget",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "文化思想界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "william-james",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "文化思想界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "john-dewey",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "文化思想界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "mencius",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "文化思想界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "zhuangzi",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "文化思想界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "han-yu",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "文化思想界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "su-shi",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "文化思想界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "sima-qian",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "文化思想界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "hu-shi",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "文化思想界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "chen-yinke",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "文化思想界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "lao-she",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "文化思想界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "shen-congwen",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "文化思想界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "orwell",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "文化思想界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "huxley",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "文化思想界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "tolstoy",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "文化思想界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "dumas",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "文化思想界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "joyce",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "文化思想界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "proust",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "文化思想界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "hemingway",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "文化思想界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "faulkner",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "文化思想界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "george-washington",
+    "b": "donald-trump",
+    "type": "同行",
+    "note": "政治界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "abraham-lincoln",
+    "b": "donald-trump",
+    "type": "同行",
+    "note": "政治界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "franklin-roosevelt",
+    "b": "donald-trump",
+    "type": "同行",
+    "note": "政治界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "john-f-kennedy",
+    "b": "donald-trump",
+    "type": "同行",
+    "note": "政治界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "mahatma-gandhi",
+    "b": "donald-trump",
+    "type": "同行",
+    "note": "政治界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "martin-luther-king",
+    "b": "donald-trump",
+    "type": "同行",
+    "note": "政治界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "margaret-thatcher",
+    "b": "donald-trump",
+    "type": "同行",
+    "note": "政治界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "francois-mitterrand",
+    "b": "donald-trump",
+    "type": "同行",
+    "note": "政治界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "jacques-chirac",
+    "b": "donald-trump",
+    "type": "同行",
+    "note": "政治界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "boris-yeltsin",
+    "b": "donald-trump",
+    "type": "同行",
+    "note": "政治界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "lee-kuan-yew",
+    "b": "donald-trump",
+    "type": "同行",
+    "note": "政治界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "jimmy-carter",
+    "b": "donald-trump",
+    "type": "同行",
+    "note": "政治界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "bill-clinton",
+    "b": "donald-trump",
+    "type": "同行",
+    "note": "政治界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "george-h-w-bush",
+    "b": "donald-trump",
+    "type": "同行",
+    "note": "政治界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "george-w-bush",
+    "b": "donald-trump",
+    "type": "同行",
+    "note": "政治界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "ronald-reagan",
+    "b": "donald-trump",
+    "type": "同行",
+    "note": "政治界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "michelle-obama",
+    "b": "donald-trump",
+    "type": "同行",
+    "note": "政治界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "princess-diana",
+    "b": "donald-trump",
+    "type": "同行",
+    "note": "政治界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "galileo-galilei",
+    "b": "yang-zhenning",
+    "type": "同行",
+    "note": "学术界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "johannes-kepler",
+    "b": "yang-zhenning",
+    "type": "同行",
+    "note": "学术界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "nicolaus-copernicus",
+    "b": "yang-zhenning",
+    "type": "同行",
+    "note": "学术界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "michael-faraday",
+    "b": "yang-zhenning",
+    "type": "同行",
+    "note": "学术界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "ludwig-boltzmann",
+    "b": "yang-zhenning",
+    "type": "同行",
+    "note": "学术界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "daniel-tsui",
+    "b": "yang-zhenning",
+    "type": "同行",
+    "note": "学术界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "charles-kao",
+    "b": "yang-zhenning",
+    "type": "同行",
+    "note": "学术界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "nikola-tesla",
+    "b": "ma-yun",
+    "type": "同行",
+    "note": "科技界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "alexander-graham-bell",
+    "b": "ma-yun",
+    "type": "同行",
+    "note": "科技界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "charles-darwin",
+    "b": "yang-zhenning",
+    "type": "同行",
+    "note": "学术界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "gregor-mendel",
+    "b": "yang-zhenning",
+    "type": "同行",
+    "note": "学术界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "francis-crick",
+    "b": "yang-zhenning",
+    "type": "同行",
+    "note": "学术界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "rosalind-franklin",
+    "b": "yang-zhenning",
+    "type": "同行",
+    "note": "学术界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "linus-pauling",
+    "b": "yang-zhenning",
+    "type": "同行",
+    "note": "学术界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "dmitri-mendeleev",
+    "b": "yang-zhenning",
+    "type": "同行",
+    "note": "学术界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "alexander-fleming",
+    "b": "yang-zhenning",
+    "type": "同行",
+    "note": "学术界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "archimedes",
+    "b": "yang-zhenning",
+    "type": "同行",
+    "note": "学术界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "euclid",
+    "b": "yang-zhenning",
+    "type": "同行",
+    "note": "学术界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "carl-gauss",
+    "b": "yang-zhenning",
+    "type": "同行",
+    "note": "学术界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "bernhard-riemann",
+    "b": "yang-zhenning",
+    "type": "同行",
+    "note": "学术界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "leonhard-euler",
+    "b": "yang-zhenning",
+    "type": "同行",
+    "note": "学术界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "henri-poincare",
+    "b": "yang-zhenning",
+    "type": "同行",
+    "note": "学术界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "david-hilbert",
+    "b": "yang-zhenning",
+    "type": "同行",
+    "note": "学术界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "kurt-godel",
+    "b": "yang-zhenning",
+    "type": "同行",
+    "note": "学术界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "norbert-wiener",
+    "b": "yang-zhenning",
+    "type": "同行",
+    "note": "学术界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "charles-babbage",
+    "b": "yang-zhenning",
+    "type": "同行",
+    "note": "学术界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "otto-hahn",
+    "b": "yang-zhenning",
+    "type": "同行",
+    "note": "学术界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "james-franck",
+    "b": "yang-zhenning",
+    "type": "同行",
+    "note": "学术界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "giannis-antetokounmpo",
+    "b": "yao-ming",
+    "type": "同行",
+    "note": "体育界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "nikola-jokic",
+    "b": "yao-ming",
+    "type": "同行",
+    "note": "体育界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "luka-doncic",
+    "b": "yao-ming",
+    "type": "同行",
+    "note": "体育界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "james-harden",
+    "b": "yao-ming",
+    "type": "同行",
+    "note": "体育界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "larry-bird",
+    "b": "yao-ming",
+    "type": "同行",
+    "note": "体育界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "nowitzki",
+    "b": "yao-ming",
+    "type": "同行",
+    "note": "体育界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "paul-pierce",
+    "b": "yao-ming",
+    "type": "同行",
+    "note": "体育界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "kevin-garnett",
+    "b": "yao-ming",
+    "type": "同行",
+    "note": "体育界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "harry-kane",
+    "b": "yao-ming",
+    "type": "同行",
+    "note": "体育界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "karim-benzema",
+    "b": "yao-ming",
+    "type": "同行",
+    "note": "体育界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "virgil-van-dijk",
+    "b": "yao-ming",
+    "type": "同行",
+    "note": "体育界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "kevin-de-bruyne",
+    "b": "yao-ming",
+    "type": "同行",
+    "note": "体育界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "maradona",
+    "b": "yao-ming",
+    "type": "同行",
+    "note": "体育界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "andy-murray",
+    "b": "yao-ming",
+    "type": "同行",
+    "note": "体育界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "venus-williams",
+    "b": "yao-ming",
+    "type": "同行",
+    "note": "体育界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "naomi-osaka",
+    "b": "yao-ming",
+    "type": "同行",
+    "note": "体育界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "carl-lewis",
+    "b": "yao-ming",
+    "type": "同行",
+    "note": "体育界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "katie-ledecky",
+    "b": "yao-ming",
+    "type": "同行",
+    "note": "体育界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "yuzuru-hanyu",
+    "b": "yao-ming",
+    "type": "同行",
+    "note": "体育界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "shohei-ohtani",
+    "b": "yao-ming",
+    "type": "同行",
+    "note": "体育界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "aaron-judge",
+    "b": "yao-ming",
+    "type": "同行",
+    "note": "体育界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "judd-trump",
+    "b": "yao-ming",
+    "type": "同行",
+    "note": "体育界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "sun-yingsha",
+    "b": "yao-ming",
+    "type": "同行",
+    "note": "体育界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "gu-ailing",
+    "b": "yao-ming",
+    "type": "同行",
+    "note": "体育界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "heng-qi",
+    "b": "yao-ming",
+    "type": "同行",
+    "note": "体育界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "florence-griffith",
+    "b": "yao-ming",
+    "type": "同行",
+    "note": "体育界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "bridge.json",
+    "a": "mike-tyson",
+    "b": "yao-ming",
+    "type": "同行",
+    "note": "体育界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "warren-buffett",
+    "b": "philip-fisher",
+    "type": "同行",
+    "note": "价值投资与成长投资思想",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "carl-icahn",
+    "b": "warren-buffett",
+    "type": "同行",
+    "note": "美国投资界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "ken-griffin",
+    "b": "steve-cohen",
+    "type": "同行",
+    "note": "美国对冲基金界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "john-templeton",
+    "b": "benjamin-graham",
+    "type": "同行",
+    "note": "价值投资界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "jim-simons",
+    "b": "warren-buffett",
+    "type": "同行",
+    "note": "定量投资与价值投资",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "mark-cuban",
+    "b": "steve-cohen",
+    "type": "同行",
+    "note": "美国职业体育球队老板",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "john-rockefeller",
+    "b": "j-p-morgan",
+    "type": "同行",
+    "note": "美国镀金时代实业与金融界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "andrew-carnegie",
+    "b": "john-rockefeller",
+    "type": "同行",
+    "note": "美国镀金时代实业家",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "cornelius-vanderbilt",
+    "b": "j-p-morgan",
+    "type": "同行",
+    "note": "美国铁路与金融界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "henry-ford",
+    "b": "john-rockefeller",
+    "type": "同行",
+    "note": "美国工业巨头",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "sam-walton",
+    "b": "henry-ford",
+    "type": "同行",
+    "note": "美国企业家",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "ray-kroc",
+    "b": "sam-walton",
+    "type": "同行",
+    "note": "美国连锁零售业",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "howard-schultz",
+    "b": "ray-kroc",
+    "type": "同行",
+    "note": "美国连锁餐饮业",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "howard-hughes",
+    "b": "j-p-morgan",
+    "type": "同行",
+    "note": "美国实业家",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "richard-branson",
+    "b": "bill-gates",
+    "type": "同行",
+    "note": "国际企业家",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "bernard-arnault",
+    "b": "coco-chanel",
+    "type": "同行",
+    "note": "法国时尚与奢侈品行业",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "karl-lagerfeld",
+    "b": "coco-chanel",
+    "type": "同事",
+    "note": "香奈儿品牌",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "giorgio-armani",
+    "b": "bernard-arnault",
+    "type": "同行",
+    "note": "国际时尚界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "anita-roddick",
+    "b": "richard-branson",
+    "type": "同行",
+    "note": "英国企业家",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "michael-bloomberg",
+    "b": "george-soros",
+    "type": "同行",
+    "note": "纽约金融界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "rupert-murdoch",
+    "b": "michael-bloomberg",
+    "type": "同行",
+    "note": "国际传媒界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "charles-koch",
+    "b": "ray-dalio",
+    "type": "同行",
+    "note": "美国商业与金融界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "li-ka-shing",
+    "b": "hui-ka-yan",
+    "type": "同行",
+    "note": "香港与内地地产业",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "li-ka-shing",
+    "b": "lee-shau-kee",
+    "type": "同行",
+    "note": "香港地产界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "stanley-ho",
+    "b": "li-ka-shing",
+    "type": "同行",
+    "note": "港澳商界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "robert-kuok",
+    "b": "li-ka-shing",
+    "type": "同行",
+    "note": "华人商界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "hui-ka-yan",
+    "b": "wang-jianlin-wanda",
+    "type": "同行",
+    "note": "中国地产业",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "kazuo-inamori",
+    "b": "konosuke-matsushita",
+    "type": "同行",
+    "note": "日本经营界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "akio-morita",
+    "b": "konosuke-matsushita",
+    "type": "同行",
+    "note": "日本电子业界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "soichiro-honda",
+    "b": "kiichiro-toyoda",
+    "type": "同行",
+    "note": "日本汽车工业",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "byung-chull-lee",
+    "b": "ju-yung-chung",
+    "type": "同行",
+    "note": "韩国财界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "mukesh-ambani",
+    "b": "azim-premji",
+    "type": "同行",
+    "note": "印度企业界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "ratan-tata",
+    "b": "mukesh-ambani",
+    "type": "同行",
+    "note": "印度企业界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "gordon-moore",
+    "b": "huang-renxun",
+    "type": "同行",
+    "note": "半导体业界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "steve-case",
+    "b": "bill-gates",
+    "type": "同行",
+    "note": "美国互联网早期",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "morris-chang",
+    "b": "gordon-moore",
+    "type": "同行",
+    "note": "半导体业界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "chen-tianqiao",
+    "b": "ma-huateng",
+    "type": "同行",
+    "note": "中国互联网界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "shi-yuzhu",
+    "b": "ding-lei",
+    "type": "同行",
+    "note": "中国互联网界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "indra-nooyi",
+    "b": "mary-barra",
+    "type": "同行",
+    "note": "美国跨国企业首席执行官",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "mary-barra",
+    "b": "henry-ford",
+    "type": "同行",
+    "note": "美国汽车工业",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "john-rockefeller",
+    "b": "warren-buffett",
+    "type": "同行",
+    "note": "美国商业与投资界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "ken-griffin",
+    "b": "warren-buffett",
+    "type": "同行",
+    "note": "美国投资界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "bernard-arnault",
+    "b": "bill-gates",
+    "type": "同行",
+    "note": "国际企业家",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "soichiro-honda",
+    "b": "elon-musk",
+    "type": "同行",
+    "note": "汽车与制造业",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "byung-chull-lee",
+    "b": "guo-taiming",
+    "type": "同行",
+    "note": "电子制造业",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "mukesh-ambani",
+    "b": "ma-yun",
+    "type": "同行",
+    "note": "亚洲电信与互联网业",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "andrew-ng",
+    "b": "geoffrey-hinton",
+    "type": "同行",
+    "note": "人工智能研究",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "demis-hassabis",
+    "b": "sam-altman",
+    "type": "同行",
+    "note": "人工智能行业",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "john-bogle",
+    "b": "warren-buffett",
+    "type": "同行",
+    "note": "价值投资理念",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "peter-lynch",
+    "b": "john-bogle",
+    "type": "同行",
+    "note": "共同基金与指数基金",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "howard-marks",
+    "b": "warren-buffett",
+    "type": "同行",
+    "note": "价值投资理念",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "michael-burry",
+    "b": "howard-marks",
+    "type": "同行",
+    "note": "价值投资研究",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "business-world.json",
+    "a": "francois-pinault",
+    "b": "bernard-arnault",
+    "type": "同行",
+    "note": "法国奢侈品行业",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "career.json",
+    "a": "tim-cook",
+    "b": "steven-wozniak",
+    "type": "同事",
+    "note": "苹果",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "career.json",
+    "a": "rao-yi",
+    "b": "yan-ning",
+    "type": "同事",
+    "note": "生命科学界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "bao-fan",
+    "b": "liu-qiangdong",
+    "type": "合作",
+    "note": "华兴资本服务京东融资",
+    "source": "待核",
+    "verified": false,
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "cao-dewang",
+    "b": "dong-mingzhu",
+    "type": "同行",
+    "note": "中国制造业企业家",
+    "source": "待核",
+    "verified": false,
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "liu-chuanzhi",
+    "b": "lei-jun",
+    "type": "同行",
+    "note": "中关村企业家群体",
+    "source": "待核",
+    "verified": false,
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "liu-xiang",
+    "b": "yao-ming",
+    "type": "同行",
+    "note": "上海籍运动员",
+    "source": "待核",
+    "verified": false,
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "li-ning",
+    "b": "yao-ming",
+    "type": "同行",
+    "note": "中国运动员创业代表",
+    "source": "待核",
+    "verified": false,
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "qiu-chengtong",
+    "b": "yang-zhenning",
+    "type": "同行",
+    "note": "华人科学界同侪",
+    "source": "待核",
+    "verified": false,
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "qian-xuesen",
+    "b": "deng-jiaoxian",
+    "type": "同行",
+    "note": "两弹一星工程",
+    "source": "待核",
+    "verified": false,
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "shen-nanpeng",
+    "b": "zhang-lei",
+    "type": "同行",
+    "note": "中国一级市场投资人",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "zhang-chaoyang",
+    "b": "li-yanhong",
+    "type": "同行",
+    "note": "中国第一代互联网创业者",
+    "source": "待核",
+    "verified": false,
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "shen-nanpeng",
+    "b": "xu-xin",
+    "type": "同行",
+    "note": "中国一级市场投资人",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "shen-nanpeng",
+    "b": "xiong-xiaoge",
+    "type": "同行",
+    "note": "中国一级市场投资人",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "shen-nanpeng",
+    "b": "zhu-xiaohu",
+    "type": "同行",
+    "note": "中国一级市场投资人",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "shen-nanpeng",
+    "b": "bao-fan",
+    "type": "同行",
+    "note": "中国一级市场投资人",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "zhang-lei",
+    "b": "bao-fan",
+    "type": "同行",
+    "note": "中国一级市场投资人",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "zhang-lei",
+    "b": "xu-xin",
+    "type": "同行",
+    "note": "中国一级市场投资人",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "xiong-xiaoge",
+    "b": "xu-xin",
+    "type": "同行",
+    "note": "中国一级市场投资人",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "xu-xiaoping",
+    "b": "xu-xin",
+    "type": "同行",
+    "note": "中国一级市场投资人",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "ding-lei",
+    "b": "zhang-chaoyang",
+    "type": "同行",
+    "note": "中国第一代互联网创业者",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "li-yanhong",
+    "b": "ma-huateng",
+    "type": "同行",
+    "note": "搜索与内容业务长期竞争",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "li-ning",
+    "b": "liu-xiang",
+    "type": "同行",
+    "note": "中国体育代表人物",
+    "source": "待核",
+    "verified": false,
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "elon-musk",
+    "b": "warren-buffett",
+    "type": "同行",
+    "note": "围绕护城河与比特币的公开辩论",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "mark-zuckerberg",
+    "b": "larry-page",
+    "type": "同行",
+    "note": "硅谷科技巨头",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "bill-gates",
+    "b": "elon-musk",
+    "type": "同行",
+    "note": "科技与慈善领域的公开互动",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "ma-yun",
+    "b": "liu-qiangdong",
+    "type": "同行",
+    "note": "电商领域长期竞争",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "liu-qiangdong",
+    "b": "huang-zheng",
+    "type": "同行",
+    "note": "电商领域竞争",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "zhang-yiming",
+    "b": "wang-xing",
+    "type": "同行",
+    "note": "中国互联网新生代创业者",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "zhang-yiming",
+    "b": "huang-zheng",
+    "type": "同行",
+    "note": "中国互联网新生代创业者",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "wang-xing",
+    "b": "huang-zheng",
+    "type": "同行",
+    "note": "中国互联网新生代创业者",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "wang-chuanfu",
+    "b": "dong-mingzhu",
+    "type": "同行",
+    "note": "中国制造业与新能源",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "larry-page",
+    "b": "bill-gates",
+    "type": "同行",
+    "note": "微软与谷歌的长期竞争",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "li-kaifu",
+    "b": "shen-nanpeng",
+    "type": "合作",
+    "note": "早期投资领域合作",
+    "source": "待核",
+    "verified": false,
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "yao-ming",
+    "b": "ma-yun",
+    "type": "合作",
+    "note": "乡村教育与公益项目",
+    "source": "待核",
+    "verified": false,
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "shi-yigong",
+    "b": "ma-huateng",
+    "type": "合作",
+    "note": "西湖大学创始捐赠",
+    "source": "待核",
+    "verified": false,
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "fan-bingbing",
+    "b": "li-bingbing",
+    "type": "同行",
+    "note": "影视圈",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "li-na",
+    "b": "yao-ming",
+    "type": "同行",
+    "note": "体坛",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "li-na",
+    "b": "liu-xiang",
+    "type": "同行",
+    "note": "体坛",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "su-bingtian",
+    "b": "yao-ming",
+    "type": "同行",
+    "note": "体坛",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "tu-youyou",
+    "b": "shi-yigong",
+    "type": "同行",
+    "note": "科学界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "stephen-hawking",
+    "b": "einstein",
+    "type": "同行",
+    "note": "理论物理",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "stephen-hawking",
+    "b": "yang-zhenning",
+    "type": "同行",
+    "note": "理论物理",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "jeff-bezos",
+    "b": "elon-musk",
+    "type": "同行",
+    "note": "商业竞争",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "sundar-pichai",
+    "b": "bill-gates",
+    "type": "同行",
+    "note": "科技行业",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "tim-cook",
+    "b": "bill-gates",
+    "type": "同行",
+    "note": "科技行业",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "steven-wozniak",
+    "b": "bill-gates",
+    "type": "同行",
+    "note": "科技行业",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "li-bingbing",
+    "b": "zhang-ziyi",
+    "type": "同行",
+    "note": "影视圈",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "lang-ping",
+    "b": "yao-ming",
+    "type": "同行",
+    "note": "体坛",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "zhang-chaoyang",
+    "b": "cao-guowei",
+    "type": "同行",
+    "note": "互联网门户",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "zhang-yiming",
+    "b": "su-hua",
+    "type": "同行",
+    "note": "短视频行业",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "yao-ming",
+    "b": "lin-dan",
+    "type": "同行",
+    "note": "体坛",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "yao-ming",
+    "b": "sun-yang",
+    "type": "同行",
+    "note": "体坛",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "dong-mingzhu",
+    "b": "zhang-ruimin",
+    "type": "同行",
+    "note": "制造业企业家",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "elon-musk",
+    "b": "huang-renxun",
+    "type": "同行",
+    "note": "科技行业",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "bill-gates",
+    "b": "larry-ellison",
+    "type": "同行",
+    "note": "科技行业",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "warren-buffett",
+    "b": "george-soros",
+    "type": "同行",
+    "note": "投资界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "warren-buffett",
+    "b": "ray-dalio",
+    "type": "同行",
+    "note": "投资界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "li-an",
+    "b": "steven-spielberg",
+    "type": "同行",
+    "note": "导演",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "steven-spielberg",
+    "b": "james-cameron",
+    "type": "同行",
+    "note": "导演",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "yao-ming",
+    "b": "lionel-messi",
+    "type": "同行",
+    "note": "体坛",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "yao-ming",
+    "b": "david-beckham",
+    "type": "同行",
+    "note": "体坛",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "cristiano-ronaldo",
+    "b": "yao-ming",
+    "type": "同行",
+    "note": "体坛",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "lionel-messi",
+    "b": "kobe-bryant",
+    "type": "同行",
+    "note": "体坛",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "david-beckham",
+    "b": "lionel-messi",
+    "type": "同行",
+    "note": "足坛",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "yi-jianlian",
+    "b": "liu-xiang",
+    "type": "同行",
+    "note": "体坛",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "lin-dan",
+    "b": "li-na",
+    "type": "同行",
+    "note": "体坛",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "zhang-manyu",
+    "b": "zhang-ziyi",
+    "type": "同行",
+    "note": "影视圈",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "zhang-yitang",
+    "b": "qiu-chengtong",
+    "type": "同行",
+    "note": "数学界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "wang-tao",
+    "b": "lei-jun",
+    "type": "同行",
+    "note": "科技企业家",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "li-shufu",
+    "b": "wang-chuanfu",
+    "type": "同行",
+    "note": "汽车制造业",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "zhang-jindong",
+    "b": "liu-qiangdong",
+    "type": "同行",
+    "note": "电商零售",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "guo-taiming",
+    "b": "dong-mingzhu",
+    "type": "同行",
+    "note": "制造业企业家",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "jia-zhangke",
+    "b": "jiang-wen",
+    "type": "同行",
+    "note": "导演",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "xu-ke",
+    "b": "wang-jiawei",
+    "type": "同行",
+    "note": "香港电影导演",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "liu-guoliang",
+    "b": "yao-ming",
+    "type": "同行",
+    "note": "体坛",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "ding-junhui",
+    "b": "yao-ming",
+    "type": "同行",
+    "note": "体坛",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "jack-dorsey",
+    "b": "mark-zuckerberg",
+    "type": "同行",
+    "note": "科技创业者",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "jamie-dimon",
+    "b": "warren-buffett",
+    "type": "同行",
+    "note": "金融界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "stephen-schwarzman",
+    "b": "george-soros",
+    "type": "同行",
+    "note": "金融投资界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "alan-turing",
+    "b": "john-wheeler",
+    "type": "同行",
+    "note": "普林斯顿学术圈",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "robert-downey-jr",
+    "b": "tom-hanks",
+    "type": "同行",
+    "note": "好莱坞演员",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "roger-federer",
+    "b": "li-na",
+    "type": "同行",
+    "note": "网球",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "tom-hanks",
+    "b": "leonardo-dicaprio",
+    "type": "同行",
+    "note": "好莱坞演员",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "scarlett-johansson",
+    "b": "steven-spielberg",
+    "type": "合作",
+    "note": "《人工智能》等",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "melinda-gates",
+    "b": "warren-buffett",
+    "type": "同行",
+    "note": "慈善事业",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "jack-dorsey",
+    "b": "elon-musk",
+    "type": "同行",
+    "note": "科技界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "jamie-dimon",
+    "b": "stephen-schwarzman",
+    "type": "同行",
+    "note": "金融界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "alan-turing",
+    "b": "einstein",
+    "type": "同行",
+    "note": "科学界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "xue-qikun",
+    "b": "pan-jianwei",
+    "type": "同行",
+    "note": "量子物理",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "wang-xiaoyun",
+    "b": "pan-jianwei",
+    "type": "同行",
+    "note": "量子信息",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "zhang-yitang",
+    "b": "chen-xingshen",
+    "type": "同行",
+    "note": "数学界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "jia-zhangke",
+    "b": "zhang-yimou",
+    "type": "同行",
+    "note": "导演",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "li-shufu",
+    "b": "cao-dewang",
+    "type": "同行",
+    "note": "实业企业家",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "zhang-jindong",
+    "b": "huang-zheng",
+    "type": "同行",
+    "note": "电商零售",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "roger-federer",
+    "b": "yao-ming",
+    "type": "同行",
+    "note": "体坛",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "xu-ke",
+    "b": "li-an",
+    "type": "同行",
+    "note": "华语导演",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "lang-lang",
+    "b": "wang-fei",
+    "type": "同行",
+    "note": "音乐界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "ding-junhui",
+    "b": "liu-xiang",
+    "type": "同行",
+    "note": "体坛",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "ma-long",
+    "b": "li-ning",
+    "type": "同行",
+    "note": "体坛",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "rafael-nadal",
+    "b": "lionel-messi",
+    "type": "同行",
+    "note": "体坛",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "neymar",
+    "b": "cristiano-ronaldo",
+    "type": "同行",
+    "note": "足坛",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "sheryl-sandberg",
+    "b": "bill-gates",
+    "type": "同行",
+    "note": "科技慈善圈",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "kimbal-musk",
+    "b": "bill-gates",
+    "type": "同行",
+    "note": "科技慈善圈",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "wang-tao",
+    "b": "ma-huateng",
+    "type": "同行",
+    "note": "科技企业家",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "guo-taiming",
+    "b": "liu-qiangdong",
+    "type": "同行",
+    "note": "制造业与电商",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "chen-kexin",
+    "b": "zhang-yimou",
+    "type": "同行",
+    "note": "导演",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "shaquille-oneal",
+    "b": "stephen-curry",
+    "type": "同行",
+    "note": "NBA",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "collab.json",
+    "a": "tian-gang",
+    "b": "chen-xingshen",
+    "type": "同行",
+    "note": "微分几何",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "education.json",
+    "a": "zhang-yaqin",
+    "b": "pan-jianwei",
+    "type": "同校",
+    "note": "中国科学技术大学",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "education.json",
+    "a": "bill-gates",
+    "b": "mark-zuckerberg",
+    "type": "同校",
+    "note": "哈佛大学",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "cheng-long",
+    "b": "zhen-zidan",
+    "type": "同行",
+    "note": "华语动作影界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "zhang-xueyou",
+    "b": "chen-yixun",
+    "type": "同行",
+    "note": "华语乐坛",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "liu-ruoying",
+    "b": "zhang-xueyou",
+    "type": "同行",
+    "note": "华语乐坛",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "zhou-jielun",
+    "b": "deng-ziqi",
+    "type": "同行",
+    "note": "华语乐坛",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "lin-junjie",
+    "b": "sun-yanzi",
+    "type": "同行",
+    "note": "华语乐坛",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "chen-xinhong",
+    "b": "zhou-jielun",
+    "type": "同行",
+    "note": "华语乐坛",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "zhang-ziyi",
+    "b": "zhao-wei",
+    "type": "同行",
+    "note": "华语影坛",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "zhang-ziyi",
+    "b": "hu-ge",
+    "type": "同事",
+    "note": "华语影视圈",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "zhang-yimou",
+    "b": "huang-bo",
+    "type": "同事",
+    "note": "电影《满城尽带黄金甲》等",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "xu-zheng",
+    "b": "shen-teng",
+    "type": "同行",
+    "note": "华语喜剧影界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "yang-mi",
+    "b": "zhao-wei",
+    "type": "同行",
+    "note": "华语影视圈",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "yao-chen",
+    "b": "zhang-ziyi",
+    "type": "同行",
+    "note": "华语影视圈",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "liao-fan",
+    "b": "zhang-yi",
+    "type": "同行",
+    "note": "华语影视圈",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "duan-yihong",
+    "b": "zhang-yi",
+    "type": "同行",
+    "note": "华语影视圈",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "tom-hanks",
+    "b": "tom-cruise",
+    "type": "同行",
+    "note": "好莱坞影界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "tom-cruise",
+    "b": "harrison-ford",
+    "type": "同行",
+    "note": "好莱坞影界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "brad-pitt",
+    "b": "tom-cruise",
+    "type": "同行",
+    "note": "好莱坞影界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "johnny-depp",
+    "b": "steven-spielberg",
+    "type": "同行",
+    "note": "好莱坞影界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "will-smith",
+    "b": "tom-cruise",
+    "type": "同行",
+    "note": "好莱坞影界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "denzel-washington",
+    "b": "morgan-freeman",
+    "type": "同事",
+    "note": "电影《为戴茜小姐开车》等",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "morgan-freeman",
+    "b": "tom-hanks",
+    "type": "同行",
+    "note": "好莱坞影界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "meryl-streep",
+    "b": "tom-hanks",
+    "type": "同行",
+    "note": "好莱坞影界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "natalie-portman",
+    "b": "jennifer-lawrence",
+    "type": "同行",
+    "note": "好莱坞影界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "jennifer-lawrence",
+    "b": "anne-hathaway",
+    "type": "同行",
+    "note": "好莱坞影界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "emma-watson",
+    "b": "anne-hathaway",
+    "type": "同行",
+    "note": "好莱坞影界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "quentin-tarantino",
+    "b": "steven-spielberg",
+    "type": "同行",
+    "note": "好莱坞导演圈",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "akira-kurosawa",
+    "b": "zhang-yimou",
+    "type": "同行",
+    "note": "国际电影导演",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "hayao-miyazaki",
+    "b": "akira-kurosawa",
+    "type": "同行",
+    "note": "日本电影界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "bong-joon-ho",
+    "b": "hirokazu-koreeda",
+    "type": "同行",
+    "note": "亚洲电影导演",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "hirokazu-koreeda",
+    "b": "hayao-miyazaki",
+    "type": "同行",
+    "note": "日本电影界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "taylor-swift",
+    "b": "beyonce",
+    "type": "同行",
+    "note": "美国流行乐坛",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "beyonce",
+    "b": "rihanna",
+    "type": "同行",
+    "note": "美国流行乐坛",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "bruno-mars",
+    "b": "rihanna",
+    "type": "同事",
+    "note": "合作单曲《Finesse》",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "avril-lavigne",
+    "b": "taylor-swift",
+    "type": "同行",
+    "note": "欧美流行乐坛",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "taylor-swift",
+    "b": "scarlett-johansson",
+    "type": "同行",
+    "note": "美国演艺娱乐界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "natalie-portman",
+    "b": "robert-downey-jr",
+    "type": "同事",
+    "note": "电影《复仇者联盟》系列",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "xie-fei",
+    "b": "wu-tianming",
+    "type": "同行",
+    "note": "中国电影导演",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "tian-zhuangzhuang",
+    "b": "chen-kaige",
+    "type": "同行",
+    "note": "第五代导演",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "zhang-yuan",
+    "b": "jia-zhangke",
+    "type": "同行",
+    "note": "第六代导演",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "cui-jian",
+    "b": "dou-wei",
+    "type": "同行",
+    "note": "中国摇滚乐圈",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "wang-yong",
+    "b": "cui-jian",
+    "type": "同行",
+    "note": "中国摇滚乐圈",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "zheng-zhou",
+    "b": "wang-yong",
+    "type": "同行",
+    "note": "中国摇滚乐圈",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "francis-ford-coppola",
+    "b": "martin-scorsese",
+    "type": "同行",
+    "note": "新好莱坞导演",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "ridley-scott",
+    "b": "francis-ford-coppola",
+    "type": "同行",
+    "note": "好莱坞导演",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "mariah-carey",
+    "b": "taylor-swift",
+    "type": "同行",
+    "note": "美国流行乐坛",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "adele",
+    "b": "ed-sheeran",
+    "type": "同行",
+    "note": "英国流行乐坛",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "chris-martin",
+    "b": "ed-sheeran",
+    "type": "同行",
+    "note": "英国音乐界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "lee-byung-hun",
+    "b": "song-kang-ho",
+    "type": "同行",
+    "note": "韩国影视界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "entertainment-world.json",
+    "a": "jun-ji-hyun",
+    "b": "lee-byung-hun",
+    "type": "同行",
+    "note": "韩国影视界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "johann-sebastian-bach",
+    "b": "antonio-vivaldi",
+    "type": "同行",
+    "note": "巴洛克音乐，巴赫曾改编维瓦尔第协奏曲",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "johann-sebastian-bach",
+    "b": "wolfgang-amadeus-mozart",
+    "type": "同行",
+    "note": "巴洛克与古典主义音乐传统，莫扎特曾改编巴赫赋格",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "ludwig-van-beethoven",
+    "b": "pyotr-ilyich-tchaikovsky",
+    "type": "同行",
+    "note": "交响曲传统",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "fryderyk-chopin",
+    "b": "lang-lang",
+    "type": "同行",
+    "note": "郎朗以演奏肖邦作品著称",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "giuseppe-verdi",
+    "b": "richard-wagner",
+    "type": "同行",
+    "note": "19世纪歌剧巨匠",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "celine-dion",
+    "b": "mariah-carey",
+    "type": "同行",
+    "note": "1990年代流行乐坛天后",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "dante-alighieri",
+    "b": "thomas-aquinas",
+    "type": "同行",
+    "note": "阿奎那在《神曲·天堂篇》中出场",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "marco-polo",
+    "b": "dante-alighieri",
+    "type": "同行",
+    "note": "13世纪意大利",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "william-shakespeare",
+    "b": "miguel-de-cervantes",
+    "type": "同行",
+    "note": "同于1616年4月23日辞世",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "william-shakespeare",
+    "b": "johann-wolfgang-von-goethe",
+    "type": "同行",
+    "note": "歌德推崇莎士比亚",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "victor-hugo",
+    "b": "balzac",
+    "type": "同行",
+    "note": "同代法国文学界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "victor-hugo",
+    "b": "charles-dickens",
+    "type": "同行",
+    "note": "19世纪欧洲现实主义文学",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "jane-austen",
+    "b": "charles-dickens",
+    "type": "同行",
+    "note": "英国小说传统",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "alexander-pushkin",
+    "b": "tolstoy",
+    "type": "同行",
+    "note": "俄罗斯文学传统",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "orhan-pamuk",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "诺贝尔文学奖得主",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "gabriel-garcia-marquez",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "莫言曾称受马尔克斯魔幻现实主义影响",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "gabriel-garcia-marquez",
+    "b": "jorge-luis-borges",
+    "type": "同行",
+    "note": "拉美文学",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "haruki-murakami",
+    "b": "kenzaburo-oe",
+    "type": "同行",
+    "note": "日本当代文学",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "thomas-hobbes",
+    "b": "john-locke",
+    "type": "同行",
+    "note": "社会契约论",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "thomas-hobbes",
+    "b": "niccolo-machiavelli",
+    "type": "同行",
+    "note": "近代政治哲学",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "thomas-aquinas",
+    "b": "aristotle",
+    "type": "同行",
+    "note": "经院哲学吸收亚里士多德思想",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "thomas-aquinas",
+    "b": "avicenna",
+    "type": "同行",
+    "note": "阿奎那思想受阿维森纳等伊斯兰哲学家影响",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "leonardo-da-vinci",
+    "b": "michelangelo",
+    "type": "同行",
+    "note": "文艺复兴三杰",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "leonardo-da-vinci",
+    "b": "raffaello-sanzio",
+    "type": "同行",
+    "note": "文艺复兴三杰",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "michelangelo",
+    "b": "raffaello-sanzio",
+    "type": "同行",
+    "note": "文艺复兴三杰",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "rembrandt",
+    "b": "vincent-van-gogh",
+    "type": "同行",
+    "note": "梵高推崇伦勃朗",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "vincent-van-gogh",
+    "b": "claude-monet",
+    "type": "同行",
+    "note": "印象派与后印象派",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "paul-cezanne",
+    "b": "vincent-van-gogh",
+    "type": "同行",
+    "note": "后印象派代表",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "paul-cezanne",
+    "b": "pablo-picasso",
+    "type": "同行",
+    "note": "毕加索深受塞尚影响，称其为现代绘画之父",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "pablo-picasso",
+    "b": "hemingway",
+    "type": "同行",
+    "note": "20世纪巴黎文艺圈",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "antoni-gaudi",
+    "b": "pablo-picasso",
+    "type": "同行",
+    "note": "同代西班牙艺术家",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "antoni-gaudi",
+    "b": "frank-lloyd-wright",
+    "type": "同行",
+    "note": "有机建筑传统",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "frank-lloyd-wright",
+    "b": "le-corbusier",
+    "type": "同行",
+    "note": "现代主义建筑",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "i-m-pei",
+    "b": "zaha-hadid",
+    "type": "同行",
+    "note": "普利兹克建筑奖得主",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "i-m-pei",
+    "b": "qian-xuesen",
+    "type": "同校",
+    "note": "均曾就读于麻省理工学院",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "liang-sicheng",
+    "b": "i-m-pei",
+    "type": "同行",
+    "note": "华人建筑师",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "qu-yuan",
+    "b": "sima-qian",
+    "type": "同行",
+    "note": "《史记》有《屈原贾生列传》",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "qu-yuan",
+    "b": "li-bai",
+    "type": "同行",
+    "note": "楚辞与浪漫主义诗歌传统",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "li-bai",
+    "b": "han-yu",
+    "type": "同行",
+    "note": "唐代文坛",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "du-fu",
+    "b": "bai-juyi",
+    "type": "同行",
+    "note": "白居易推崇杜甫，倡导新乐府",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "li-qingzhao",
+    "b": "su-shi",
+    "type": "同行",
+    "note": "宋代词坛，李清照《词论》评点苏轼",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "li-qingzhao",
+    "b": "xin-qiji",
+    "type": "同行",
+    "note": "济南二安，李清照与辛弃疾并称",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "xin-qiji",
+    "b": "su-shi",
+    "type": "同行",
+    "note": "苏辛，豪放词派",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "zhu-xi",
+    "b": "confucius",
+    "type": "同行",
+    "note": "儒家道统",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "zhu-xi",
+    "b": "wang-yangming",
+    "type": "同行",
+    "note": "宋明理学与心学",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "cao-xueqin",
+    "b": "zhang-ailing",
+    "type": "同行",
+    "note": "张爱玲推重《红楼梦》",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "zhang-ailing",
+    "b": "ba-jin",
+    "type": "同行",
+    "note": "中国现代文学",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "hippocrates",
+    "b": "avicenna",
+    "type": "同行",
+    "note": "阿维森纳《医典》继承古希腊医学传统",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "pythagoras",
+    "b": "euclid",
+    "type": "同行",
+    "note": "古希腊数学",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "pythagoras",
+    "b": "plato",
+    "type": "同行",
+    "note": "毕达哥拉斯学派影响柏拉图哲学",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "al-khwarizmi",
+    "b": "avicenna",
+    "type": "同行",
+    "note": "伊斯兰黄金时代学者",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "g-h-hardy",
+    "b": "david-hilbert",
+    "type": "同行",
+    "note": "20世纪初数学界",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "zhang-heng",
+    "b": "zu-chongzhi",
+    "type": "同行",
+    "note": "中国古代天文学与数学",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "zhang-heng",
+    "b": "cai-lun",
+    "type": "同行",
+    "note": "东汉科技",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "shen-kuo",
+    "b": "li-shizhen",
+    "type": "同行",
+    "note": "中国古代科技",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "shen-kuo",
+    "b": "zhang-heng",
+    "type": "同行",
+    "note": "中国古代科技",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "li-shizhen",
+    "b": "tu-youyou",
+    "type": "同行",
+    "note": "中医药学",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "meyer-rothschild",
+    "b": "j-p-morgan",
+    "type": "同行",
+    "note": "家族银行与近代银行业",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "ben-bernanke",
+    "b": "milton-friedman",
+    "type": "同行",
+    "note": "伯南克研究大萧条，曾肯定弗里德曼的结论",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "john-maynard-keynes",
+    "b": "adam-smith",
+    "type": "同行",
+    "note": "经济学传统",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "john-maynard-keynes",
+    "b": "milton-friedman",
+    "type": "同行",
+    "note": "凯恩斯主义与货币主义的论战",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "zeng-yuqun",
+    "b": "wang-chuanfu",
+    "type": "同行",
+    "note": "动力电池与新能源汽车，宁德时代与比亚迪同业竞争",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "he-xiangjian",
+    "b": "dong-mingzhu",
+    "type": "同行",
+    "note": "家电同业竞争，美的与格力",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "he-xiangjian",
+    "b": "zhang-ruimin",
+    "type": "同行",
+    "note": "中国家电企业",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "li-dongsheng",
+    "b": "dong-mingzhu",
+    "type": "同行",
+    "note": "中国家电与消费电子",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "li-dongsheng",
+    "b": "he-xiangjian",
+    "type": "同行",
+    "note": "中国家电企业",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "wei-jianjun",
+    "b": "wang-chuanfu",
+    "type": "同行",
+    "note": "自主品牌车企",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "wei-jianjun",
+    "b": "li-shufu",
+    "type": "同行",
+    "note": "自主品牌车企",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "werner-von-siemens",
+    "b": "thomas-edison",
+    "type": "同行",
+    "note": "电气工业先驱",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "werner-von-siemens",
+    "b": "robert-bosch",
+    "type": "同行",
+    "note": "德国工业先驱",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "amir-khan",
+    "b": "cheng-long",
+    "type": "同行",
+    "note": "亚洲影坛",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "ronaldo-nazario",
+    "b": "pele",
+    "type": "同行",
+    "note": "巴西足球两代巨星",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "didier-drogba",
+    "b": "sadio-mane",
+    "type": "同行",
+    "note": "非洲足球代表人物",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "margaret-thatcher",
+    "b": "stephen-hawking",
+    "type": "同校",
+    "note": "均曾就读于牛津大学",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "bill-clinton",
+    "b": "stephen-hawking",
+    "type": "同校",
+    "note": "均曾就读于牛津大学",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "einstein",
+    "b": "franklin-roosevelt",
+    "type": "同行",
+    "note": "1939年联名致信罗斯福，建议研制原子弹",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "oppenheimer",
+    "b": "harry-truman",
+    "type": "同行",
+    "note": "1945年就原子弹使用与战后核管制会面",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "yao-ming",
+    "b": "qian-xuesen",
+    "type": "同校",
+    "note": "均曾就读于上海交通大学",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "christopher-nolan",
+    "b": "oppenheimer",
+    "type": "同行",
+    "note": "诺兰执导传记片《奥本海默》",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "einstein",
+    "b": "rabindranath-tagore",
+    "type": "同行",
+    "note": "1930年在柏林会面，就科学与真理展开对谈",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "einstein",
+    "b": "sigmund-freud",
+    "type": "同行",
+    "note": "1932年通信《为什么战争》",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "antonio-vivaldi",
+    "b": "giuseppe-verdi",
+    "type": "同行",
+    "note": "意大利歌剧与器乐传统",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "mei-lanfang",
+    "b": "lu-xun",
+    "type": "同行",
+    "note": "鲁迅曾撰文评论梅兰芳的京剧艺术",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "rembrandt",
+    "b": "leonardo-da-vinci",
+    "type": "同行",
+    "note": "欧洲古典绘画传统",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "leonardo-da-vinci",
+    "b": "pablo-picasso",
+    "type": "同行",
+    "note": "西方绘画艺术传统",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "johann-sebastian-bach",
+    "b": "ludwig-van-beethoven",
+    "type": "同行",
+    "note": "德国古典音乐传统",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "frank-lloyd-wright",
+    "b": "i-m-pei",
+    "type": "同行",
+    "note": "现代建筑大师",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "alan-greenspan",
+    "b": "warren-buffett",
+    "type": "同行",
+    "note": "美国金融与投资界",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "zu-chongzhi",
+    "b": "hua-luogeng",
+    "type": "同行",
+    "note": "中国数学家",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "ben-bernanke",
+    "b": "warren-buffett",
+    "type": "同行",
+    "note": "美国金融与投资界",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "bai-juyi",
+    "b": "su-shi",
+    "type": "同行",
+    "note": "苏轼推崇白居易，唐宋诗坛",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "jane-austen",
+    "b": "orwell",
+    "type": "同行",
+    "note": "英国文学传统",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "zhang-heng",
+    "b": "qian-xuesen",
+    "type": "同行",
+    "note": "中国科学传统",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "michelangelo",
+    "b": "pablo-picasso",
+    "type": "同行",
+    "note": "西方绘画艺术传统",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "raffaello-sanzio",
+    "b": "pablo-picasso",
+    "type": "同行",
+    "note": "西方绘画艺术传统",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "rembrandt",
+    "b": "pablo-picasso",
+    "type": "同行",
+    "note": "西方绘画艺术传统",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "claude-monet",
+    "b": "pablo-picasso",
+    "type": "同行",
+    "note": "印象派与现代绘画",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "paul-gauguin",
+    "b": "pablo-picasso",
+    "type": "同行",
+    "note": "后印象派与现代绘画",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "vincent-van-gogh",
+    "b": "pablo-picasso",
+    "type": "同行",
+    "note": "后印象派与现代绘画",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "jorge-luis-borges",
+    "b": "miguel-de-cervantes",
+    "type": "同行",
+    "note": "博尔赫斯著有《皮埃尔·梅纳德，〈堂吉诃德〉的作者》",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "hippocrates",
+    "b": "li-shizhen",
+    "type": "同行",
+    "note": "东西方医学传统",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "al-khwarizmi",
+    "b": "zu-chongzhi",
+    "type": "同行",
+    "note": "古代数学传统",
+    "source": "公开资料",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "lang-lang",
+    "b": "johann-sebastian-bach",
+    "type": "同行",
+    "note": "郎朗曾录制巴赫《哥德堡变奏曲》",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "confucius",
+    "b": "mencius",
+    "type": "同行",
+    "note": "儒家学派",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "laozi",
+    "b": "zhuangzi",
+    "type": "同行",
+    "note": "道家学派",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "kant",
+    "b": "hegel",
+    "type": "同行",
+    "note": "德国古典哲学",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "hegel",
+    "b": "nietzsche",
+    "type": "同行",
+    "note": "德国哲学传统",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "schopenhauer",
+    "b": "nietzsche",
+    "type": "同行",
+    "note": "唯意志论哲学",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "descartes",
+    "b": "kant",
+    "type": "同行",
+    "note": "近代哲学",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "rousseau",
+    "b": "voltaire",
+    "type": "同行",
+    "note": "法国启蒙思想家",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "john-locke",
+    "b": "david-hume",
+    "type": "同行",
+    "note": "英国经验主义哲学",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "karl-marx",
+    "b": "hegel",
+    "type": "同行",
+    "note": "辩证法思想传承",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "max-weber",
+    "b": "karl-marx",
+    "type": "同行",
+    "note": "社会学与政治经济学",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "emile-durkheim",
+    "b": "max-weber",
+    "type": "同行",
+    "note": "现代社会学的奠基人",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "b-f-skinner",
+    "b": "william-james",
+    "type": "同行",
+    "note": "美国心理学",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "maslow",
+    "b": "carl-jung",
+    "type": "同行",
+    "note": "心理学理论",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "piaget",
+    "b": "john-dewey",
+    "type": "同行",
+    "note": "认知发展与教育心理学",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "han-yu",
+    "b": "confucius",
+    "type": "同行",
+    "note": "儒家道统",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "su-shi",
+    "b": "han-yu",
+    "type": "同行",
+    "note": "唐宋古文运动",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "sima-qian",
+    "b": "confucius",
+    "type": "同行",
+    "note": "史记记载儒家",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "chen-yinke",
+    "b": "qian-zhongshu",
+    "type": "同行",
+    "note": "现代学界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "qian-zhongshu",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "中国文学界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "ba-jin",
+    "b": "lao-she",
+    "type": "同行",
+    "note": "现代文学",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "lao-she",
+    "b": "shen-congwen",
+    "type": "同行",
+    "note": "现代文学",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "tolkien",
+    "b": "orwell",
+    "type": "同行",
+    "note": "英国现代文学",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "orwell",
+    "b": "huxley",
+    "type": "同行",
+    "note": "反乌托邦文学",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "dostoevsky",
+    "b": "tolstoy",
+    "type": "同行",
+    "note": "俄国文学巨匠",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "dumas",
+    "b": "balzac",
+    "type": "同行",
+    "note": "法国文学",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "kafka",
+    "b": "joyce",
+    "type": "同行",
+    "note": "现代主义文学",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "proust",
+    "b": "joyce",
+    "type": "同行",
+    "note": "现代主义文学",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "hemingway",
+    "b": "faulkner",
+    "type": "同行",
+    "note": "美国现代文学",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "steinbeck",
+    "b": "hemingway",
+    "type": "同行",
+    "note": "美国文学",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "steinbeck",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "诺贝尔文学奖得主",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "tolkien",
+    "b": "zhang-yimou",
+    "type": "同行",
+    "note": "文学与影视改编",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "sigmund-freud",
+    "b": "steven-spielberg",
+    "type": "同行",
+    "note": "心理学与影视",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "adam-smith",
+    "b": "warren-buffett",
+    "type": "同行",
+    "note": "经济学与投资思想",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "karl-marx",
+    "b": "qian-xuesen",
+    "type": "同行",
+    "note": "思想学说",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "lu-xun",
+    "b": "ma-yun",
+    "type": "同行",
+    "note": "文化名人",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "kafka",
+    "b": "yan-ning",
+    "type": "同行",
+    "note": "文化名人",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "socrates",
+    "b": "confucius",
+    "type": "同行",
+    "note": "东西方哲学奠基人",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "rousseau",
+    "b": "adam-smith",
+    "type": "同行",
+    "note": "启蒙思想与经济学",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "ba-jin",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "中国现代与当代文学",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "dostoevsky",
+    "b": "cheng-long",
+    "type": "同行",
+    "note": "文学与影视艺术",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "balzac",
+    "b": "mo-yan",
+    "type": "同行",
+    "note": "现实主义文学",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "plato",
+    "b": "alan-turing",
+    "type": "同行",
+    "note": "西方思想传统",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "mozi",
+    "b": "confucius",
+    "type": "同行",
+    "note": "先秦显学",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "han-feizi",
+    "b": "confucius",
+    "type": "同行",
+    "note": "先秦思想",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "sunzi",
+    "b": "sun-bin",
+    "type": "同行",
+    "note": "兵家学派",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "xunzi",
+    "b": "mencius",
+    "type": "同行",
+    "note": "儒家学派",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "dong-zhongshu",
+    "b": "xunzi",
+    "type": "同行",
+    "note": "汉代儒学",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "john-stuart-mill",
+    "b": "david-hume",
+    "type": "同行",
+    "note": "英国哲学传统",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "soeren-kierkegaard",
+    "b": "nietzsche",
+    "type": "同行",
+    "note": "存在主义先驱",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "jean-paul-sartre",
+    "b": "soeren-kierkegaard",
+    "type": "同行",
+    "note": "存在主义哲学",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "humanities-world.json",
+    "a": "sunzi",
+    "b": "confucius",
+    "type": "同行",
+    "note": "先秦诸子",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "leaders-world.json",
+    "a": "george-washington",
+    "b": "abraham-lincoln",
+    "type": "同行",
+    "note": "美国总统",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "leaders-world.json",
+    "a": "abraham-lincoln",
+    "b": "franklin-roosevelt",
+    "type": "同行",
+    "note": "美国总统",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "leaders-world.json",
+    "a": "franklin-roosevelt",
+    "b": "john-f-kennedy",
+    "type": "同行",
+    "note": "美国总统",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "leaders-world.json",
+    "a": "john-f-kennedy",
+    "b": "jimmy-carter",
+    "type": "同行",
+    "note": "美国总统",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "leaders-world.json",
+    "a": "winston-churchill",
+    "b": "margaret-thatcher",
+    "type": "同行",
+    "note": "英国首相",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "leaders-world.json",
+    "a": "jacques-chirac",
+    "b": "emmanuel-macron",
+    "type": "同行",
+    "note": "法国总统",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "leaders-world.json",
+    "a": "pope-francis",
+    "b": "angela-merkel",
+    "type": "同行",
+    "note": "国际公众人物",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "leaders-world.json",
+    "a": "mahatma-gandhi",
+    "b": "nelson-mandela",
+    "type": "同行",
+    "note": "非暴力抗争领袖",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "leaders-world.json",
+    "a": "martin-luther-king",
+    "b": "nelson-mandela",
+    "type": "同行",
+    "note": "民权运动领袖",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "leaders-world.json",
+    "a": "martin-luther-king",
+    "b": "barack-obama",
+    "type": "同行",
+    "note": "美国民权精神传承",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "leaders-world.json",
+    "a": "narendra-modi",
+    "b": "lee-kuan-yew",
+    "type": "同行",
+    "note": "亚洲政界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "leaders-world.json",
+    "a": "shinzo-abe",
+    "b": "lee-kuan-yew",
+    "type": "同行",
+    "note": "亚洲政界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "leaders-world.json",
+    "a": "donald-trump",
+    "b": "warren-buffett",
+    "type": "同行",
+    "note": "美国公众人物",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "leaders-world.json",
+    "a": "nelson-mandela",
+    "b": "melinda-gates",
+    "type": "同行",
+    "note": "全球慈善事业",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "leaders-world.json",
+    "a": "winston-churchill",
+    "b": "steven-spielberg",
+    "type": "同行",
+    "note": "历史与影视",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "leaders-world.json",
+    "a": "emmanuel-macron",
+    "b": "bernard-arnault",
+    "type": "同行",
+    "note": "法国公众人物",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "leaders-world.json",
+    "a": "vladimir-putin",
+    "b": "james-cameron",
+    "type": "同行",
+    "note": "国际公众人物",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "leaders-world.json",
+    "a": "narendra-modi",
+    "b": "mukesh-ambani",
+    "type": "同行",
+    "note": "印度公众人物",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "leaders-world.json",
+    "a": "lee-kuan-yew",
+    "b": "li-ka-shing",
+    "type": "同行",
+    "note": "亚洲政商界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "leaders-world.json",
+    "a": "theodore-roosevelt",
+    "b": "franklin-roosevelt",
+    "type": "同行",
+    "note": "美国总统",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "science-world.json",
+    "a": "isaac-newton",
+    "b": "einstein",
+    "type": "同行",
+    "note": "物理学界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "science-world.json",
+    "a": "galileo-galilei",
+    "b": "isaac-newton",
+    "type": "同行",
+    "note": "物理学界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "science-world.json",
+    "a": "nicolaus-copernicus",
+    "b": "johannes-kepler",
+    "type": "同行",
+    "note": "天文学界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "science-world.json",
+    "a": "james-maxwell",
+    "b": "einstein",
+    "type": "同行",
+    "note": "电磁学与相对论",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "science-world.json",
+    "a": "ludwig-boltzmann",
+    "b": "james-maxwell",
+    "type": "同行",
+    "note": "统计力学",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "science-world.json",
+    "a": "samuel-ting",
+    "b": "yang-zhenning",
+    "type": "同行",
+    "note": "物理学界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "science-world.json",
+    "a": "daniel-tsui",
+    "b": "steven-chu",
+    "type": "同行",
+    "note": "实验物理学界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "science-world.json",
+    "a": "steven-chu",
+    "b": "einstein",
+    "type": "同行",
+    "note": "物理学界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "science-world.json",
+    "a": "charles-kao",
+    "b": "steven-chu",
+    "type": "同行",
+    "note": "物理学界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "science-world.json",
+    "a": "thomas-edison",
+    "b": "alexander-graham-bell",
+    "type": "同行",
+    "note": "发明界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "science-world.json",
+    "a": "wilhelm-rontgen",
+    "b": "einstein",
+    "type": "同行",
+    "note": "物理学界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "science-world.json",
+    "a": "charles-darwin",
+    "b": "gregor-mendel",
+    "type": "同行",
+    "note": "生物学界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "science-world.json",
+    "a": "gregor-mendel",
+    "b": "thomas-hunt-morgan",
+    "type": "同行",
+    "note": "遗传学界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "science-world.json",
+    "a": "thomas-hunt-morgan",
+    "b": "shi-yigong",
+    "type": "同行",
+    "note": "生命科学界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "science-world.json",
+    "a": "francis-crick",
+    "b": "rosalind-franklin",
+    "type": "同行",
+    "note": "DNA 结构研究",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "science-world.json",
+    "a": "rosalind-franklin",
+    "b": "linus-pauling",
+    "type": "同行",
+    "note": "分子生物学界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "science-world.json",
+    "a": "linus-pauling",
+    "b": "james-watson",
+    "type": "同行",
+    "note": "分子生物学界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "science-world.json",
+    "a": "dmitri-mendeleev",
+    "b": "alfred-nobel",
+    "type": "同行",
+    "note": "化学界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "science-world.json",
+    "a": "alfred-nobel",
+    "b": "marie-curie",
+    "type": "同行",
+    "note": "化学界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "science-world.json",
+    "a": "alexander-fleming",
+    "b": "louis-pasteur",
+    "type": "同行",
+    "note": "微生物学界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "science-world.json",
+    "a": "louis-pasteur",
+    "b": "tu-youyou",
+    "type": "同行",
+    "note": "生物医学界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "science-world.json",
+    "a": "roger-tsien",
+    "b": "tu-youyou",
+    "type": "同行",
+    "note": "化学与药物学界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "science-world.json",
+    "a": "archimedes",
+    "b": "euclid",
+    "type": "同行",
+    "note": "数学界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "science-world.json",
+    "a": "euclid",
+    "b": "leonhard-euler",
+    "type": "同行",
+    "note": "数学界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "science-world.json",
+    "a": "carl-gauss",
+    "b": "leonhard-euler",
+    "type": "同行",
+    "note": "数学界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "science-world.json",
+    "a": "bernhard-riemann",
+    "b": "henri-poincare",
+    "type": "同行",
+    "note": "数学界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "science-world.json",
+    "a": "henri-poincare",
+    "b": "david-hilbert",
+    "type": "同行",
+    "note": "数学界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "science-world.json",
+    "a": "david-hilbert",
+    "b": "kurt-godel",
+    "type": "同行",
+    "note": "数学界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "science-world.json",
+    "a": "norbert-wiener",
+    "b": "john-von-neumann",
+    "type": "同行",
+    "note": "数学界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "science-world.json",
+    "a": "ada-lovelace",
+    "b": "alan-turing",
+    "type": "同行",
+    "note": "计算机科学先驱",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "science-world.json",
+    "a": "john-von-neumann",
+    "b": "yao-qizhi",
+    "type": "同行",
+    "note": "计算机科学界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "science-world.json",
+    "a": "hideki-yukawa",
+    "b": "einstein",
+    "type": "同行",
+    "note": "理论物理学界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "science-world.json",
+    "a": "yoichiro-nambu",
+    "b": "yang-zhenning",
+    "type": "同行",
+    "note": "理论物理学界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "science-world.json",
+    "a": "otto-hahn",
+    "b": "ernest-rutherford",
+    "type": "同行",
+    "note": "核物理学界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "science-world.json",
+    "a": "james-watson",
+    "b": "shi-yigong",
+    "type": "同行",
+    "note": "生命科学界",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "science-world.json",
+    "a": "thomas-edison",
+    "b": "steve-jobs",
+    "type": "同行",
+    "note": "发明家与科技先驱",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "science-world.json",
+    "a": "hua-luogeng",
+    "b": "chen-xingshen",
+    "type": "同行",
+    "note": "中国现代数学奠基人",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "science-world.json",
+    "a": "su-buqing",
+    "b": "chen-xingshen",
+    "type": "同行",
+    "note": "微分几何研究",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "science-world.json",
+    "a": "pan-chengdong",
+    "b": "chen-jingrun",
+    "type": "同行",
+    "note": "数论研究",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "science-world.json",
+    "a": "yan-jici",
+    "b": "wu-youxun",
+    "type": "同行",
+    "note": "中国近代物理学界",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "science-world.json",
+    "a": "qian-sanqiang",
+    "b": "qian-xuesen",
+    "type": "同行",
+    "note": "两弹一星元勋",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "science-world.json",
+    "a": "emmanuelle-charpentier",
+    "b": "james-watson",
+    "type": "同行",
+    "note": "分子生物学研究",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "science-world.json",
+    "a": "katalin-kariko",
+    "b": "jennifer-doudna",
+    "type": "同行",
+    "note": "核糖核酸分子生物学研究",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "sports-world.json",
+    "a": "giannis-antetokounmpo",
+    "b": "kevin-durant",
+    "type": "同行",
+    "note": "NBA 球星",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "sports-world.json",
+    "a": "nikola-jokic",
+    "b": "luka-doncic",
+    "type": "同行",
+    "note": "NBA 球星",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "sports-world.json",
+    "a": "usain-bolt",
+    "b": "liu-xiang",
+    "type": "同行",
+    "note": "田径短跑世界纪录保持者",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "sports-world.json",
+    "a": "carl-lewis",
+    "b": "usain-bolt",
+    "type": "同行",
+    "note": "田径短跑传奇",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "sports-world.json",
+    "a": "florence-griffith",
+    "b": "usain-bolt",
+    "type": "同行",
+    "note": "短跑世界纪录保持者",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "sports-world.json",
+    "a": "michael-phelps",
+    "b": "katie-ledecky",
+    "type": "同行",
+    "note": "美国游泳传奇",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "sports-world.json",
+    "a": "sun-yang",
+    "b": "michael-phelps",
+    "type": "同行",
+    "note": "游泳奥运冠军",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "sports-world.json",
+    "a": "simone-biles",
+    "b": "li-ning",
+    "type": "同行",
+    "note": "体操传奇",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "sports-world.json",
+    "a": "yuzuru-hanyu",
+    "b": "gu-ailing",
+    "type": "同行",
+    "note": "冬季项目奥运冠军",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "sports-world.json",
+    "a": "shohei-ohtani",
+    "b": "aaron-judge",
+    "type": "同行",
+    "note": "MLB 球星",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "sports-world.json",
+    "a": "tiger-woods",
+    "b": "michael-jordan",
+    "type": "同行",
+    "note": "美国体坛传奇",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "sports-world.json",
+    "a": "mike-tyson",
+    "b": "muhammad-ali",
+    "type": "同行",
+    "note": "世界重量级拳王",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "sports-world.json",
+    "a": "erling-haaland",
+    "b": "lionel-messi",
+    "type": "同行",
+    "note": "世界足球先生",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "sports-world.json",
+    "a": "harry-kane",
+    "b": "erling-haaland",
+    "type": "同行",
+    "note": "英超金靴射手",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "sports-world.json",
+    "a": "sadio-mane",
+    "b": "lionel-messi",
+    "type": "同行",
+    "note": "世界足球先生评选",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "sports-world.json",
+    "a": "luka-doncic",
+    "b": "nowitzki",
+    "type": "同行",
+    "note": "达拉斯独行侠球星",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "sports-world.json",
+    "a": "yuzuru-hanyu",
+    "b": "su-yiming",
+    "type": "同行",
+    "note": "冬季奥运冠军",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "sports-world.json",
+    "a": "su-yiming",
+    "b": "yao-ming",
+    "type": "同行",
+    "note": "中国体育明星",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "sports-world.json",
+    "a": "aaron-judge",
+    "b": "mike-tyson",
+    "type": "同行",
+    "note": "美国体坛名人",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "sports-world.json",
+    "a": "muhammad-ali",
+    "b": "michael-jordan",
+    "type": "同行",
+    "note": "美国体坛传奇",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "sports-world.json",
+    "a": "pele",
+    "b": "cristiano-ronaldo",
+    "type": "同行",
+    "note": "足球球王",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "sports-world.json",
+    "a": "ronaldinho",
+    "b": "ronnie-osullivan",
+    "type": "同行",
+    "note": "体坛名人",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "sports-world.json",
+    "a": "damian-lillard",
+    "b": "stephen-curry",
+    "type": "同行",
+    "note": "NBA全明星",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "sports-world.json",
+    "a": "mo-salah",
+    "b": "kevin-de-bruyne",
+    "type": "同行",
+    "note": "英超球星",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "sports-world.json",
+    "a": "maria-sharapova",
+    "b": "serena-williams",
+    "type": "同行",
+    "note": "女子网球名将",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "sports-world.json",
+    "a": "bjorn-borg",
+    "b": "roger-federer",
+    "type": "同行",
+    "note": "网球名宿",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "sports-world.json",
+    "a": "andre-agassi",
+    "b": "bjorn-borg",
+    "type": "同行",
+    "note": "网球名宿",
+    "source": "维基百科",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "sports-world.json",
+    "a": "yang-yang",
+    "b": "gu-ailing",
+    "type": "同行",
+    "note": "中国冰雪运动",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "tech-cn.json",
+    "a": "chen-ou",
+    "b": "liu-qiangdong",
+    "type": "同行",
+    "note": "中国电商创业者",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "tech-cn.json",
+    "a": "luo-yonghao",
+    "b": "lei-jun",
+    "type": "同行",
+    "note": "中国智能手机行业",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "tech-cn.json",
+    "a": "jia-yueting",
+    "b": "zhou-hongyi",
+    "type": "同行",
+    "note": "中国互联网创业者",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "tech-cn.json",
+    "a": "zhang-xuhao",
+    "b": "wang-xing",
+    "type": "同行",
+    "note": "中国本地生活服务行业",
+    "source": "公开报道",
+    "reason": "未达到互相认识标准"
+  },
+  {
+    "file": "invest.json",
+    "a": "shen-nanpeng",
+    "b": "ma-yun",
+    "type": "投资",
+    "note": "红杉资本早期投资阿里巴巴",
+    "source": "待核",
+    "verified": false,
+    "reason": "依据不实：红杉资本并非阿里巴巴投资方，且原为待核"
+  }
+]

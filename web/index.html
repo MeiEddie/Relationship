@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>几个人 · 人物关系连接图</title>
+<meta name="theme-color" content="#ffffff" id="theme-color">
+<script>
+  // 默认亮色；只有用户手动切过暗色才在首屏前套用，避免闪一下
+  try {
+    if (localStorage.getItem('jige-ren-theme') === 'dark') {
+      document.documentElement.dataset.theme = 'dark';
+    }
+  } catch (err) { /* 本地文件或隐私模式下读不到存储，按默认亮色处理 */ }
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="stage">
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="切换到暗色模式" title="切换到暗色模式" aria-pressed="false">
+  <svg class="ic ic-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.35 5.35l1.56 1.56M17.09 17.09l1.56 1.56M18.65 5.35l-1.56 1.56M6.91 17.09l-1.56 1.56"/></svg>
+  <svg class="ic ic-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 14.6A8.6 8.6 0 0 1 9.4 3.6a8.6 8.6 0 1 0 11 11z"/></svg>
+  <span class="theme-label" id="theme-label">暗色</span>
+</button>
+<main class="wrap">
+
+  <!-- 第一步：入口 -->
+  <section id="view-intro" class="view">
+    <header class="head">
+      <h1>几个人</h1>
+      <p class="lede">看看两个人是怎么连上的。</p>
+    </header>
+
+    <p class="intro-text">
+      <span class="intro-lead">输入两个名字，路径会一步步画出来。</span>
+      只收录双方实际互相认识的公开关系，不限隔几个人，只要顺向连得上就画出完整路径；查不到会直说。目前只收公众人物，库外的人查不了，数据都在本地。
+      <span class="intro-meta" id="intro-stat"></span>
+    </p>
+
+    <section class="query" aria-label="选择两个人物">
+      <div class="field">
+        <label for="from">起点</label>
+        <div class="combo">
+          <input id="from" type="text" placeholder="比如 马云" autocomplete="off" spellcheck="false">
+          <div class="sug" id="from-sug"></div>
+        </div>
+      </div>
+      <button class="swap" id="swap" type="button" title="交换两个人物" aria-label="交换两个人物">⇄</button>
+      <div class="field">
+        <label for="to">目标</label>
+        <div class="combo">
+          <input id="to" type="text" placeholder="比如 爱因斯坦" autocomplete="off" spellcheck="false">
+          <div class="sug" id="to-sug"></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="bar">
+      <button class="primary" id="go" type="button">查一查</button>
+      <span class="notice" id="notice" aria-live="polite"></span>
+    </div>
+
+    <details class="library" id="library">
+      <summary class="library-toggle">浏览人物库 <span class="lib-count" id="lib-count"></span></summary>
+      <div class="lib-body">
+        <input type="text" id="lib-search" class="lib-search" placeholder="搜姓名或身份，如 物理学家" autocomplete="off" spellcheck="false">
+        <div class="lib-filters" id="lib-filters" aria-label="按属性筛选"></div>
+        <div class="lib-meta" id="lib-meta"></div>
+        <div class="lib-list" id="lib-list"></div>
+      </div>
+    </details>
+  </section>
+
+  <!-- 第二步：结果 -->
+  <section id="view-result" class="view" hidden>
+    <div class="result-head">
+      <button class="back" id="back" type="button">← 换两个人</button>
+      <span class="stat" id="stat"></span>
+      <button class="share" id="share" type="button">复制链接</button>
+    </div>
+
+    <section id="result" class="result" aria-live="polite"></section>
+
+    <footer class="foot">
+      <span id="fig"></span>
+      <span class="legend">
+        <i class="ln strong"></i><span>强关系</span>
+        <i class="ln medium"></i><span>中等关系</span>
+        <i class="ln weak"></i><span>弱关系</span>
+        <i class="ln unverified"></i><span>待核</span>
+      </span>
+    </footer>
+  </section>
+
+</main>
+</div>
+<script src="graph.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

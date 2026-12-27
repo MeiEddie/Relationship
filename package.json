@@ -1,0 +1,16 @@
+{
+  "name": "jige-ren",
+  "version": "0.47.0",
+  "private": true,
+  "description": "几个人 —— 本地人物关系连接图，输入两个人名，看他们之间隔了几个人",
+  "scripts": {
+    "validate": "node build/validate.mjs",
+    "build": "node build/build-graph.mjs",
+    "analyze": "node build/analyze.mjs",
+    "smoke": "node build/smoke.mjs",
+    "check": "node build/check.mjs",
+    "check:strict": "node build/check.mjs --strict",
+    "verify": "node build/check.mjs --no-write",
+    "gaps": "node build/gaps.mjs"
+  }
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "file": "career.json",
+    "a": "feng-kamen",
+    "b": "teller",
+    "type": "同事",
+    "basis": "共事",
+    "note": "加州理工，曼哈顿计划",
+    "source": "维基百科",
+    "reason": "依据不实：冯·卡门未参加曼哈顿计划，泰勒也非加州理工同事，原“共事”说明站不住"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "wolfgang-amadeus-mozart",
+    "b": "ludwig-van-beethoven",
+    "type": "同行",
+    "basis": "会面",
+    "note": "1787年贝多芬在维也纳拜会莫扎特",
+    "source": "维基百科",
+    "reason": "“1787年维也纳拜会莫扎特”出自后世转述，现代学界多认为无可靠史料证实两人见过面"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "ludwig-van-beethoven",
+    "b": "franz-liszt",
+    "type": "同行",
+    "basis": "会面",
+    "note": "李斯特少年时在维也纳获贝多芬接见",
+    "source": "维基百科",
+    "reason": "“少年李斯特获贝多芬接见”系李斯特晚年自述的传说，学界普遍存疑"
+  },
+  {
+    "file": "gap-v070.json",
+    "a": "liang-sicheng",
+    "b": "lin-huiyin",
+    "type": "同校",
+    "basis": "同窗",
+    "note": "均曾就读于宾夕法尼亚大学",
+    "source": "维基百科",
+    "reason": "与同一对人物的配偶边重复，属冗余登记"
+  },
+  {
+    "file": "collab.json",
+    "a": "zhou-runfa",
+    "b": "cheng-long",
+    "type": "合作",
+    "basis": "合作",
+    "note": "香港电影",
+    "source": "公开报道",
+    "reason": "依据不实：两人从未合作出演电影，原说明“香港电影”站不住"
+  },
+  {
+    "file": "invest.json",
+    "a": "shen-nanpeng",
+    "b": "chen-rui",
+    "type": "投资",
+    "basis": "投资",
+    "note": "红杉中国投资哔哩哔哩",
+    "source": "公开报道",
+    "reason": "依据不实：红杉资本（中国）并非哔哩哔哩投资方，投资方记载有误"
+  }
+]

@@ -1,0 +1,234 @@
+{
+  "version": "0.46.0",
+  "description": "同行不再保留“合作”“共事”依据：12 条同行·合作按实际关系改判为 合作 7、同事 2、投资 1、同行·通信 1、同行·会面 1；同时在 data/bases.json 中收紧同行允许依据。",
+  "changes": [
+    {
+      "before": {
+        "a": "jan-lievens",
+        "b": "rembrandt",
+        "type": "同行",
+        "basis": "合作",
+        "note": "1620 年代在莱顿共用画室、共同研习鲁本斯并相互借鉴，1631 年分别绘制《受难》系列后各自发展",
+        "source": "哥伦比亚大学 Art Humanities Primary Source Reader：Constantijn Huygens 自传摘录"
+      },
+      "after": {
+        "a": "jan-lievens",
+        "b": "rembrandt",
+        "type": "同事",
+        "basis": "共事",
+        "note": "1620 年代在莱顿共用画室、共同研习鲁本斯并相互借鉴，1631 年分别绘制《受难》系列后各自发展",
+        "source": "哥伦比亚大学 Art Humanities Primary Source Reader：Constantijn Huygens 自传摘录"
+      },
+      "reason": "1620 年代同用莱顿画室、共同研习，属同工作室共事，不是共同完成一件作品"
+    },
+    {
+      "before": {
+        "a": "max-weber",
+        "b": "werner-sombart",
+        "type": "同行",
+        "basis": "合作",
+        "note": "1903 年二人共同参与创办并编辑《社会科学与社会政策杂志》，1909 年共同筹备创立德国社会学会，私交甚笃",
+        "source": "澎湃新闻 2024《以韦伯为志业：经济学史中的桑巴特与韦伯》"
+      },
+      "after": {
+        "a": "max-weber",
+        "b": "werner-sombart",
+        "type": "合作",
+        "basis": "合作",
+        "note": "1903 年二人共同参与创办并编辑《社会科学与社会政策杂志》，1909 年共同筹备创立德国社会学会，私交甚笃",
+        "source": "澎湃新闻 2024《以韦伯为志业：经济学史中的桑巴特与韦伯》"
+      },
+      "reason": "1903 年共同创办并编辑《社会科学与社会政策杂志》、1909 年共同筹备德国社会学会，属共同项目合作"
+    },
+    {
+      "before": {
+        "a": "jack-byrne",
+        "b": "michael-burry",
+        "type": "同行",
+        "basis": "合作",
+        "note": "伯里创立 Scion Capital 初期允许伯恩执掌的 White Mountains 购入部分股权，伯里称当时即知伯恩是巴菲特在 GEICO 的旧部",
+        "source": "Business Insider 对迈克尔·伯里的访谈（2026）"
+      },
+      "after": {
+        "a": "jack-byrne",
+        "b": "michael-burry",
+        "type": "投资",
+        "basis": "投资",
+        "note": "伯里创立 Scion Capital 初期，伯恩执掌的 White Mountains 购入部分股权；伯里在采访中称当时即知伯恩是巴菲特在 GEICO 的旧部，双方在融资中直接接触",
+        "source": "Business Insider 对迈克尔·伯里的访谈（2026）"
+      },
+      "reason": "White Mountains 出资入股伯里创立的 Scion Capital，属融资中的出资方与被投方关系，改投资"
+    },
+    {
+      "before": {
+        "a": "greg-lippmann",
+        "b": "michael-burry",
+        "type": "同行",
+        "basis": "合作",
+        "note": "2005 年 5 月德意志银行交易员利普曼向伯里售出首笔 6000 万美元次贷信用违约互换，半年后又试图回购其约 7.5 亿美元头寸",
+        "source": "Michael Lewis《The Big Short》；Adventures in Cre《The Big Short》章节摘要"
+      },
+      "after": {
+        "a": "greg-lippmann",
+        "b": "michael-burry",
+        "type": "同行",
+        "basis": "通信",
+        "note": "2005 年 5 月利普曼向伯里售出首笔 6000 万美元次贷信用违约互换，同年 11 月 4 日利普曼电邮伯里要求赎回该笔头寸，伯里获利后同意",
+        "source": "Michael Lewis《The Big Short》"
+      },
+      "reason": "二人是 CDS 交易对手，记的是出售与电邮赎回往来，不是合作；有公开记录的邮件双向通信，改同行·通信"
+    },
+    {
+      "before": {
+        "a": "greg-lippmann",
+        "b": "steve-eisman",
+        "type": "同行",
+        "basis": "合作",
+        "note": "2006 年 2 月利普曼向艾斯曼推介次贷信用违约互换交易，并安排其团队与标准普尔、穆迪评级机构会面",
+        "source": "Michael Lewis《The Big Short》第三章"
+      },
+      "after": {
+        "a": "greg-lippmann",
+        "b": "steve-eisman",
+        "type": "同行",
+        "basis": "会面",
+        "note": "2006 年初利普曼向艾斯曼当面推介次贷信用违约互换交易，并安排其团队与标准普尔、穆迪评级机构会面；同年 ASF 年会晚宴上二人同桌",
+        "source": "Michael Lewis《The Big Short》第三章；美国纽约南区法院 Eisman 陈述材料（2013）"
+      },
+      "reason": "利普曼到访推介、年会晚宴同桌，是当面接触，不是共同完成项目，改同行·会面"
+    },
+    {
+      "before": {
+        "a": "august-belmont-jr",
+        "b": "j-p-morgan",
+        "type": "同行",
+        "basis": "合作",
+        "note": "1895 年 2 月 8 日，贝尔蒙公司代表伦敦 N.M. 罗斯柴尔德父子公司、J.P. 摩根公司代表伦敦 J.S. 摩根公司，共同与美国财政签订 6500 万美元黄金债券承销合同",
+        "source": "美国众议院第 275 号决议报告（1895-02-13）所载合同原文"
+      },
+      "after": {
+        "a": "august-belmont-jr",
+        "b": "j-p-morgan",
+        "type": "合作",
+        "basis": "合作",
+        "note": "1895 年 2 月 8 日，贝尔蒙公司代表伦敦 N.M. 罗斯柴尔德父子公司、J.P. 摩根公司代表伦敦 J.S. 摩根公司，共同与美国财政签订 6500 万美元黄金债券承销合同",
+        "source": "美国众议院第 275 号决议报告（1895-02-13）所载合同原文"
+      },
+      "reason": "1895 年两家公司共同与美国财政签订 6500 万美元黄金债券承销合同，属共同商业项目合作"
+    },
+    {
+      "before": {
+        "a": "joseph-lister",
+        "b": "thomas-huxley",
+        "type": "同行",
+        "basis": "合作",
+        "note": "1889 年二人同属伦敦市政厅筹建的预防医学研究所委员会（后改名李斯特预防医学研究所），李斯特后来出任委员会主席，并以皇家学会会长身份发表第三届赫胥黎纪念讲座",
+        "source": "Royal Society Publishing《The Lister Institute of Preventive Medicine》(1948)；《The Huxley Lecture》(BMJ)"
+      },
+      "after": {
+        "a": "joseph-lister",
+        "b": "thomas-huxley",
+        "type": "同事",
+        "basis": "共事",
+        "note": "1889 年二人同属伦敦市政厅筹建的预防医学研究所委员会（后改名李斯特预防医学研究所），李斯特后来出任委员会主席，并以皇家学会会长身份发表第三届赫胥黎纪念讲座",
+        "source": "Royal Society Publishing《The Lister Institute of Preventive Medicine》(1948)；《The Huxley Lecture》(BMJ)"
+      },
+      "reason": "1889 年同属伦敦市政厅筹建的预防医学研究所委员会，属同一委员会共事，不是共同完成作品"
+    },
+    {
+      "before": {
+        "a": "elizabeth-blackburn",
+        "b": "jack-szostak",
+        "type": "同行",
+        "basis": "合作",
+        "note": "1980 年新罕布什尔 DNA 研讨会上绍斯塔克邀布莱克本合作，将四膜虫端粒序列接到酵母线性质粒末端，1982 年共同发表端粒克隆论文",
+        "source": "《科学的发展》2010 年第 9 期《端粒酶的发现》；Szostak & Blackburn, Cell 29 (1982)"
+      },
+      "after": {
+        "a": "elizabeth-blackburn",
+        "b": "jack-szostak",
+        "type": "合作",
+        "basis": "合作",
+        "note": "1980 年新罕布什尔 DNA 研讨会上绍斯塔克邀布莱克本合作，将四膜虫端粒序列接到酵母线性质粒末端，1982 年共同发表端粒克隆论文",
+        "source": "《科学的发展》2010 年第 9 期《端粒酶的发现》；Szostak & Blackburn, Cell 29 (1982)"
+      },
+      "reason": "1980 年绍斯塔克邀布莱克本合作，1982 年共同发表端粒克隆论文（Cell 29），属共同研究项目合作"
+    },
+    {
+      "before": {
+        "a": "philip-johnson",
+        "b": "zaha-hadid",
+        "type": "同行",
+        "basis": "合作",
+        "note": "1988 年 6 月 23 日至 8 月 30 日，约翰逊与马克·威格利在纽约现代艺术博物馆策划“解构主义建筑”展，选定哈迪德 1983 年香港“峰顶”竞赛方案参展，约翰逊撰写图录前言",
+        "source": "MoMA 新闻稿 No.29《Deconstructivist Architecture》(1988 年 3 月)；MoMA 展览图录 ISBN 087070298X"
+      },
+      "after": {
+        "a": "philip-johnson",
+        "b": "zaha-hadid",
+        "type": "合作",
+        "basis": "合作",
+        "note": "1988 年 6 月 23 日至 8 月 30 日，约翰逊与马克·威格利在纽约现代艺术博物馆策划“解构主义建筑”展，选定哈迪德 1983 年香港“峰顶”竞赛方案参展，约翰逊撰写图录前言",
+        "source": "MoMA 新闻稿 No.29《Deconstructivist Architecture》(1988 年 3 月)；MoMA 展览图录 ISBN 087070298X"
+      },
+      "reason": "1988 年 MoMA“解构主义建筑”展是共同参与的展览项目（约翰逊策划、哈迪德参展），改合作"
+    },
+    {
+      "before": {
+        "a": "philip-johnson",
+        "b": "rem-koolhaas",
+        "type": "同行",
+        "basis": "合作",
+        "note": "同一 1988 年 MoMA“解构主义建筑”展中，约翰逊将库哈斯的鹿特丹建筑与塔楼等作品列入七位参展建筑师名单，并与之共同出版展览图录",
+        "source": "MoMA 新闻稿 No.29《Deconstructivist Architecture》(1988 年 3 月)；MoMA 展览图录 ISBN 087070298X"
+      },
+      "after": {
+        "a": "philip-johnson",
+        "b": "rem-koolhaas",
+        "type": "合作",
+        "basis": "合作",
+        "note": "1988 年 MoMA“解构主义建筑”展，约翰逊与马克·威格利策划，将库哈斯的鹿特丹建筑与塔楼等作品列入七位参展建筑师名单并收入展览图录",
+        "source": "MoMA 新闻稿 No.29《Deconstructivist Architecture》(1988 年 3 月)；MoMA 展览图录 ISBN 087070298X"
+      },
+      "reason": "同一 1988 年 MoMA“解构主义建筑”展项目（约翰逊策划、库哈斯参展并收入图录），改合作"
+    },
+    {
+      "before": {
+        "a": "sheng-xuanhuai",
+        "b": "zhang-jian",
+        "type": "同行",
+        "basis": "合作",
+        "note": "1897年二人分领张之洞所购官机办大生纱厂与华盛纺织；1900年协同推动“东南互保”，1911年6月张謇应邀参加盛宣怀酒会商议设立太平洋轮船公司，1912年盛宣怀专函邀张謇出任汉冶萍公司总经理",
+        "source": "《张謇和盛宣怀：从“立宪”到“革命”巨变时代两绅商》；庄安正《张謇与盛宣怀交往考》"
+      },
+      "after": {
+        "a": "sheng-xuanhuai",
+        "b": "zhang-jian",
+        "type": "合作",
+        "basis": "合作",
+        "note": "1897年二人分领张之洞所购官机办大生纱厂与华盛纺织；1900年协同推动“东南互保”，1911年6月张謇应邀参加盛宣怀酒会商议设立太平洋轮船公司，1912年盛宣怀专函邀张謇出任汉冶萍公司总经理",
+        "source": "《张謇和盛宣怀：从“立宪”到“革命”巨变时代两绅商》；庄安正《张謇与盛宣怀交往考》"
+      },
+      "reason": "1900 年协同推动“东南互保”、1911 年商议设立太平洋轮船公司，属共同参与的商业/政治项目合作"
+    },
+    {
+      "before": {
+        "a": "lee-shau-kee",
+        "b": "robert-kuok",
+        "type": "同行",
+        "basis": "合作",
+        "note": "2006年郭鹤年与李兆基同为玖龙纸业赴港上市的战略投资者，各认购2000万美元新股；2020年二人又同为“香港再出发大联盟”共同发起人",
+        "source": "南方都市报《玖龙纸业赴港上市募资34亿港元》(2006-03-03)；东方日报《港名流与郭鹤年组联盟》(2020-05-05)"
+      },
+      "after": {
+        "a": "lee-shau-kee",
+        "b": "robert-kuok",
+        "type": "合作",
+        "basis": "合作",
+        "note": "2006年郭鹤年与李兆基同为玖龙纸业赴港上市的战略投资者，各认购2000万美元新股；2020年二人又同为“香港再出发大联盟”共同发起人",
+        "source": "南方都市报《玖龙纸业赴港上市募资34亿港元》(2006-03-03)；东方日报《港名流与郭鹤年组联盟》(2020-05-05)"
+      },
+      "reason": "2006 年同为玖龙纸业上市战略投资者、2020 年同为“香港再出发大联盟”共同发起人，属共同商业与公益项目合作"
+    }
+  ]
+}

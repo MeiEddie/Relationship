@@ -1,0 +1,10 @@
+{
+  "配偶": { "strength": "strong", "symmetric": true },
+  "亲属": { "strength": "strong", "symmetric": true },
+  "同事": { "strength": "strong", "symmetric": true },
+  "师从": { "strength": "strong", "symmetric": true, "reverseLabel": "师徒" },
+  "合作": { "strength": "medium", "symmetric": true },
+  "投资": { "strength": "medium", "symmetric": true, "reverseLabel": "获投" },
+  "同校": { "strength": "weak", "symmetric": true },
+  "同行": { "strength": "weak", "symmetric": true }
+}
